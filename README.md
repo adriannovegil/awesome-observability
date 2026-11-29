@@ -142,6 +142,7 @@ There are many more commands and methodologies you can apply to drill deeper.
 
 ### Events & Problems
 
+- [Ambera Forge](https://ambera.app/) - Hosted error and event tracking for web apps: errors grouped by fingerprint, an error spike read within minutes, and an issue opened when a count crosses a stated threshold, with alerts to e-mail, Slack, Discord or a webhook.
 - [CrashPilot](https://github.com/CrashPilotX/crashpilot-agent) - Open-source (MIT) Linux crash forensics agent that explains why a machine went down: OOM kills, kernel panics, NVIDIA Xid GPU faults, thermal shutdowns, PCIe and disk errors. `crashpilot classify` works offline on pasted logs, and a Kubernetes DaemonSet is included.
 - [kausa](https://github.com/fedeam/kausa) - Kubernetes controller that groups the Warning events and failing Pods of a workload into one incident and writes an LLM-generated explanation as an Event on the workload. Read-only, redacts what it sends and works with local models. Pre-alpha.
 - [kubernetes-event-exporter](https://github.com/opsgenie/kubernetes-event-exporter) - This tool allows exporting the often missed Kubernetes events to various outputs so that they can be used for observability or alerting purposes.
