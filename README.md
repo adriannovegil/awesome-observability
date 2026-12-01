@@ -132,6 +132,7 @@ There are many more commands and methodologies you can apply to drill deeper.
 <!--lint ignore double-link-->
 - [inspectIT Ocelot](https://github.com/inspectIT/inspectit-ocelot) - Java agent for collecting performance, tracing and business data.
 - [OpenTelemetry eBPF Instrumentation](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation) - Zero-code instrumentation that uses eBPF to produce OpenTelemetry trace spans and RED metrics for HTTP/S and gRPC services, without changing the application; the upstream project of Grafana Beyla.
+- [contextpropagation.io](https://contextpropagation.io/) - Open test matrix of trace context and baggage propagation across OpenTelemetry, Datadog, Elastic APM and New Relic, 8 languages, HTTP/gRPC/Kafka/RabbitMQ.
 
 ### Logging
 
