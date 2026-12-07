@@ -439,6 +439,7 @@ Tools for rocessing the system data.
 
 - [dead-mans-switch](https://github.com/jimy-r/dead-mans-switch) - Sentinel-freshness checker for scheduled jobs that alerts on missing success instead of on errors.
 - [SLO Error Budget Calculator](https://github.com/kkkevins/slo-error-budget-calculator) - Browser-based SLO error budget and burn-rate calculator that generates multiwindow, multi-burn-rate Prometheus alerting rules.
+- [opsgenie-export](https://github.com/amonitdev/opsgenie-export) - Read-only Python CLI that exports Opsgenie configuration (users, teams, schedules, escalations, routing rules, integrations, heartbeats) to YAML or JSON, with secrets redacted.
 
 ### Triggers
 
