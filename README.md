@@ -647,6 +647,7 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [Monitorable](https://monitorable.io/) - Hosted Linux server monitoring built on OpenTelemetry. An open-source Collector-based agent sends host, Docker, systemd and SMART disk metrics over OTLP, with alerting in the service.
 - [Measure](https://measure.sh/) - Open-source mobile observability platform for monitoring and debugging crashes, ANRs, and performance issues across Android, iOS, Flutter, React Native, and Kotlin Multiplatform.
 - [Axiom](https://axiom.co/) - Modern machine data platform for high-volume OpenTelemetry logs, traces, metrics and other event data. Petabyte-scale, schema-less ingest on a fully managed event store.
+- [Flowhawk](https://flowhawk.dev/) - Hosted observability on OpenTelemetry and ClickHouse that groups traces, logs, metrics, errors and sessions by the business flow they belong to, such as checkout or sign-up, with an on-call agent whose proposed actions run only after a person approves them.
 
 ## 15. Examples and Sandboxes
 
