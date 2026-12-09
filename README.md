@@ -240,6 +240,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [OpenTelemetry Collector Recipes](https://github.com/Fractal-Techware/opentelemetry-collector-recipes) - OpenTelemetry Collector configurations validated in CI against a pinned otelcol-contrib version, covering a hardened OTLP agent, file logs to Loki via OTLP and basic PII redaction with OTTL.
 - [amlint](https://github.com/danikdanik2013/amlint) - Linter and routing simulator for Prometheus Alertmanager configurations. Finds routes that never match, inhibit rules that mute too much and notification templates that fail at send time, and runs routing unit tests in CI.
 - [zeroreads](https://github.com/Bisman-Singh/zeroreads) - Finds the Loki log lines no logged query, alert or dashboard reads, proves it for each rule, and writes OpenTelemetry Collector, Vector or Fluent Bit configuration that aggregates, samples, archives or drops them, with a shadow mode that measures before anything is removed.
+- [ZeroLog Monitoring Converter](https://github.com/ZerologCH/monitoring-converter) - Local-first Rust/WebAssembly converter and offline CLI translating monitoring and alert configs across 11 platforms (PRTG, Zabbix, Prometheus, Alertmanager, Checkmk, Nagios, Icinga 2, Grafana Alerting, LibreNMS, SolarWinds Orion, Datadog Monitors) with alert-loss diagnostics.
 
 ## 7. Storage
 
