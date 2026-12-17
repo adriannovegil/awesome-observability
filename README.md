@@ -667,6 +667,7 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [My Awesome Profiling Repo ;-)](https://github.com/adriannovegil/awesome-profiling)
 - https://github.com/crazy-canux/awesome-monitoring
 - https://github.com/Enapiuz/awesome-monitoring
+- [Awesome Dev Tools](https://github.com/open-lists/awesome-dev-tools) - Language-independent developer tools, with a section on debugging and observability.
 - https://speakerdeck.com/adriancole/observability-3-ways-logging-metrics-and-tracing
 - https://landscape.cncf.io/
 - https://www.influxdata.com/products/
