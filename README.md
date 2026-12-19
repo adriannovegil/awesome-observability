@@ -76,6 +76,7 @@ In the article you can see how with a few tools and in a short time, you can get
 There are many more commands and methodologies you can apply to drill deeper.
 
 - [NextReset](https://nextreset.ai/) - Independent AI service status resource with official incident source links and Codex reset history.
+- [IsDownNow](https://isdownnow.com/) - Free real-time outage tracker and service status checker monitoring 3,216+ online services, cloud providers, and APIs with official status page links.
 
 
 ## 3. Collect
