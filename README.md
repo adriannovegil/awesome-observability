@@ -496,6 +496,7 @@ As LLMs and AI agents become core to modern applications, observability for thes
 - [MCPOp](https://github.com/jangtrinh/mcpop) - Stdio proxy for MCP servers that records JSON-RPC traffic to local SQLite and flags repeated failed tool calls, arguments that break the tool schema, and slow calls, with a localhost dashboard and replay of recorded calls. Single Go binary, source-available (PolyForm Shield 1.0.0).
 - [realornoise](https://github.com/ajaysurya1221/agent-reliability-ci) - Local CLI that compares recent Claude Code and Codex session logs with earlier days on recorded measures such as reasoning tokens per response and failed file edits, reporting REAL DROP, NO DROP or CANNOT TELL. It does not prove a quality loss or identify its cause. Apache-2.0.
 - [Agnost AI](https://agnost.ai/) - Managed, OpenTelemetry-native monitoring for AI agents in production: traces, conversation analysis, failure detection and fixes verified against past runs.
+- [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic evaluation runner for OpenTelemetry GenAI agent traces, A2A AgentCards, and MCP tool lists.
 
 ### Instrumentation & SDKs
 
