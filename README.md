@@ -284,6 +284,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [Grafana Tempo](https://github.com/grafana/tempo) - Open source, easy-to-use and high-scale distributed tracing backend.
 <!--lint ignore double-link-->
 - [Haystack](https://expediadotcom.github.io/haystack/) - A resilient, scalable tracing and analysis system.
+- [Monoscope](https://github.com/monoscope-tech/monoscope) - Open-source, OpenTelemetry-native backend for logs, traces and metrics that stores everything in your own S3 bucket as Delta Lake/Parquet, including full API request/response payloads.
 
 ### Search Engine
 
