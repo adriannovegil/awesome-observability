@@ -665,6 +665,7 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [Forge](https://github.com/reliant-labs/forge) - Open-source Go + React framework and CLI with OpenTelemetry built in. `forge env up dev` starts a local OTel Collector, ClickHouse and HyperDX already receiving traces, metrics and logs, and `forge obs check` judges each deploy against its own telemetry.
 - [Prod Forge Backend](https://github.com/prod-forge/backend) - NestJS reference API with a local Prometheus, Loki, Tempo and Grafana stack on Docker Compose, structured logs with trace IDs and a script that verifies the pipeline end to end.
 - [SnowOps Labs](https://github.com/snowops-oss/snowopslabs) - Local Kubernetes lab with Prometheus, Grafana, Loki and Tempo installed, plus injected faults to diagnose from the metrics, logs and traces.
+- [Observability in a Box (OIB)](https://github.com/matijazezelj/oib) - Docker Compose observability sandbox with Prometheus, Loki, Tempo, Alloy and Grafana, plus instrumented application examples.
 
 ## 16. References
 
