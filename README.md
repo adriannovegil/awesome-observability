@@ -90,6 +90,7 @@ There are many more commands and methodologies you can apply to drill deeper.
 - [Kuberhealthy](https://github.com/kuberhealthy/kuberhealthy) - Kubernetes operator for synthetic monitoring and continuous process verification.
 - [ingraind](https://github.com/foniod/foniod) - Security monitoring agent built around RedBPF for complex containerized environments and endpoints.
 - [Opentelemetry](https://opentelemetry.io/) - Integrated set of APIs and libraries as well as a collection mechanism via an agent and collector.
+- [SenHub Agent](https://github.com/senhub-io/senhub-agent) - Open source OpenTelemetry agent; host metrics, logs, traces and SNMP collected once and served to OTLP, Prometheus, Zabbix, PRTG and Nagios at the same time.
 - [top](https://www.booleanworld.com/guide-linux-top-command/) - Allows users to monitor processes and system resource usage on Linux. It is one of the most useful tools in a sysadmin's toolbox, and it comes pre-installed on every distribution.
 - [htop](https://support.cloudways.com/system-monitoring-using-htop-command/) - Command line utility that allows you to interactively monitor your system's vital resources or server's processes in real time.
 - [ctop](https://github.com/bcicen/ctop) - Top-like interface for container metrics.
