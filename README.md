@@ -662,6 +662,7 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [Measure](https://measure.sh/) - Open-source mobile observability platform for monitoring and debugging crashes, ANRs, and performance issues across Android, iOS, Flutter, React Native, and Kotlin Multiplatform.
 - [Axiom](https://axiom.co/) - Modern machine data platform for high-volume OpenTelemetry logs, traces, metrics and other event data. Petabyte-scale, schema-less ingest on a fully managed event store.
 - [LogDrop](https://logdrop.io/) - Mobile and web observability platform. SDKs for iOS, Android, React Native, Flutter and web collect crashes, logs, network requests, device context and performance data from real users' devices, with APM, backend infrastructure monitoring, anomaly detection and an MCP server for AI assistants.
+- [Waitcher](https://waitcher.dev/docs/) - Synthetic monitoring from your repository. HTTP, certificate, API and Playwright-based browser checks are declared in `waitcher.json` and deployed with a CLI, with screenshots, logs and traces kept for every run and hosted status pages. Free plan available.
 
 ## 15. Examples and Sandboxes
 
