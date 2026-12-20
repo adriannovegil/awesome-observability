@@ -504,6 +504,7 @@ As LLMs and AI agents become core to modern applications, observability for thes
 - [realornoise](https://github.com/ajaysurya1221/agent-reliability-ci) - Local CLI that compares recent Claude Code and Codex session logs with earlier days on recorded measures such as reasoning tokens per response and failed file edits, reporting REAL DROP, NO DROP or CANNOT TELL. It does not prove a quality loss or identify its cause. Apache-2.0.
 - [Agnost AI](https://agnost.ai/) - Managed, OpenTelemetry-native monitoring for AI agents in production: traces, conversation analysis, failure detection and fixes verified against past runs.
 - [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic evaluation runner for OpenTelemetry GenAI agent traces, A2A AgentCards, and MCP tool lists.
+- [Uncoil](https://github.com/Uncoil-dev/Uncoil) - Tracing for AI agents: each run is one timeline of model calls, tool calls, retries, tokens and cost, with the first failed step marked. TypeScript and Python SDKs (MIT) and OTLP/HTTP ingest.
 
 ### Instrumentation & SDKs
 
