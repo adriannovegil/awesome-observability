@@ -620,6 +620,7 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [BetterDB Monitor](https://betterdb.com) - Monitoring for Valkey, Redis, and Dragonfly, with Prometheus and OpenTelemetry (OTLP) metrics export and OTLP ingest.
 - [KittyTrace](https://kittytrace.com/) - Self-hosted error tracking that takes events from existing Sentry SDKs. Runs on your own Cloudflare account (Workers and D1) or on a Linux server with Docker, and has a CLI that lets coding agents read issues, events and stack traces. One-time license.
 - [GenClass Runtime](https://github.com/genclass-dev/GenClass) - Open-source browser library that reports race conditions in web apps while they happen (stale responses landing over newer data, duplicate submits, failure storms), each with its evidence, using a small on-device model; report-only by default. Anonymous diagnostics are on by default on public hosts, off on localhost, and turned off with `telemetry: false`.
+- [DeadBro](https://www.deadbro.com/) - Hosted performance monitoring and error tracking for Ruby on Rails, with request traces, SQL timings and N+1 query detection. Free plan available.
 
 
 ## 13. Service Mesh
