@@ -482,6 +482,7 @@ As LLMs and AI agents become core to modern applications, observability for thes
 - [Langtrace](https://github.com/Scale3-Labs/langtrace) - Open source OpenTelemetry-based observability for LLM applications.
 - [Lookspan](https://github.com/JoniMartin27/lookspan) - Local-first observability for AI agents. One command (`npx lookspan`) runs a dashboard with traces, a timeline/waterfall view, cost tracking, replay & LLM-as-judge, and datasets. MCP-native, with OpenAI/Anthropic drop-ins and an OpenTelemetry receiver — all data stays on your machine.
 - [Opik](https://github.com/comet-ml/opik) - Debug, evaluate, and monitor LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
+- [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) - Apache-2.0 Python client for submitting existing AI interactions to a hosted measurement API and retrieving structured results and signed evidence. Measurement requires a NeoMundi API key.
 - [Vobo](https://github.com/getbeton/vobo) - Open-source human review for AI output. Anchored comments and a hashed evidence chain. Self-hostable.
 - [Laminar](https://github.com/lmnr-ai/lmnr) - Open-source observability and analytics platform purpose-built for AI agents. Built in Rust for performance.
 - [Agenta](https://github.com/Agenta-AI/agenta) - Open-source LLMOps platform for prompt playground, prompt management, LLM evaluation, and observability.
