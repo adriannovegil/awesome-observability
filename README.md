@@ -76,6 +76,7 @@ In the article you can see how with a few tools and in a short time, you can get
 There are many more commands and methodologies you can apply to drill deeper.
 
 - [NextReset](https://nextreset.ai/) - Independent AI service status resource with official incident source links and Codex reset history.
+- [OverageIndex](https://github.com/Manho/overageindex) - Open-source (MIT) offline, zero-telemetry 30-day cloud log overage and incident spike calculator (Web, CLI, and local stdio MCP server) built on verified public vendor rate cards.
 
 
 ## 3. Collect
