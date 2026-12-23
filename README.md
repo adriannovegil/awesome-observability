@@ -90,6 +90,7 @@ There are many more commands and methodologies you can apply to drill deeper.
 - [Kuberhealthy](https://github.com/kuberhealthy/kuberhealthy) - Kubernetes operator for synthetic monitoring and continuous process verification.
 - [ingraind](https://github.com/foniod/foniod) - Security monitoring agent built around RedBPF for complex containerized environments and endpoints.
 - [Opentelemetry](https://opentelemetry.io/) - Integrated set of APIs and libraries as well as a collection mechanism via an agent and collector.
+- [SenHub Agent](https://github.com/senhub-io/senhub-agent) - Open source OpenTelemetry agent; host metrics, logs, traces and SNMP collected once and served to OTLP, Prometheus, Zabbix, PRTG and Nagios at the same time.
 - [top](https://www.booleanworld.com/guide-linux-top-command/) - Allows users to monitor processes and system resource usage on Linux. It is one of the most useful tools in a sysadmin's toolbox, and it comes pre-installed on every distribution.
 - [htop](https://support.cloudways.com/system-monitoring-using-htop-command/) - Command line utility that allows you to interactively monitor your system's vital resources or server's processes in real time.
 - [ctop](https://github.com/bcicen/ctop) - Top-like interface for container metrics.
@@ -132,6 +133,7 @@ There are many more commands and methodologies you can apply to drill deeper.
 <!--lint ignore double-link-->
 - [inspectIT Ocelot](https://github.com/inspectIT/inspectit-ocelot) - Java agent for collecting performance, tracing and business data.
 - [OpenTelemetry eBPF Instrumentation](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation) - Zero-code instrumentation that uses eBPF to produce OpenTelemetry trace spans and RED metrics for HTTP/S and gRPC services, without changing the application; the upstream project of Grafana Beyla.
+- [contextpropagation.io](https://contextpropagation.io/) - Open test matrix of trace context and baggage propagation across OpenTelemetry, Datadog, Elastic APM and New Relic, 8 languages, HTTP/gRPC/Kafka/RabbitMQ.
 
 ### Logging
 
@@ -142,6 +144,7 @@ There are many more commands and methodologies you can apply to drill deeper.
 
 ### Events & Problems
 
+- [Ambera Forge](https://ambera.app/) - Hosted error and event tracking for web apps: errors grouped by fingerprint, an error spike read within minutes, and an issue opened when a count crosses a stated threshold, with alerts to e-mail, Slack, Discord or a webhook.
 - [CrashPilot](https://github.com/CrashPilotX/crashpilot-agent) - Open-source (MIT) Linux crash forensics agent that explains why a machine went down: OOM kills, kernel panics, NVIDIA Xid GPU faults, thermal shutdowns, PCIe and disk errors. `crashpilot classify` works offline on pasted logs, and a Kubernetes DaemonSet is included.
 - [kausa](https://github.com/fedeam/kausa) - Kubernetes controller that groups the Warning events and failing Pods of a workload into one incident and writes an LLM-generated explanation as an Event on the workload. Read-only, redacts what it sends and works with local models. Pre-alpha.
 - [kubernetes-event-exporter](https://github.com/opsgenie/kubernetes-event-exporter) - This tool allows exporting the often missed Kubernetes events to various outputs so that they can be used for observability or alerting purposes.
@@ -229,6 +232,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [PFC-JSONL](https://github.com/ImpossibleForge/pfc-jsonl) - Specialized JSONL log compressor with block-level timestamp indexing for efficient log storage. ~9% compression ratio with Fluent Bit integration and DuckDB queryable archives.
 - [logden](https://github.com/ginkida/logden) - Compact centralized logging gateway that ingests logs over HTTP into a Go stdlib service and stores them in ClickHouse, built to run on a ~1 GB RAM VPS.
 - [kibbr](https://github.com/pratyaydeep/kibbr) - Log store for structured JSON logs that compresses them, often below zstd -19, and keeps them queryable from a CLI or web console. Single static Rust binary.
+- [LogCompress](https://github.com/TimurRakhmatullin86/logcompress) - Selects relevant log lines and correlated context for investigation from large log volumes. Reduces 100k+ lines to the ones that matter for a given query or incident.
 
 ### Events
 
@@ -240,6 +244,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [OpenTelemetry Collector Recipes](https://github.com/Fractal-Techware/opentelemetry-collector-recipes) - OpenTelemetry Collector configurations validated in CI against a pinned otelcol-contrib version, covering a hardened OTLP agent, file logs to Loki via OTLP and basic PII redaction with OTTL.
 - [amlint](https://github.com/danikdanik2013/amlint) - Linter and routing simulator for Prometheus Alertmanager configurations. Finds routes that never match, inhibit rules that mute too much and notification templates that fail at send time, and runs routing unit tests in CI.
 - [zeroreads](https://github.com/Bisman-Singh/zeroreads) - Finds the Loki log lines no logged query, alert or dashboard reads, proves it for each rule, and writes OpenTelemetry Collector, Vector or Fluent Bit configuration that aggregates, samples, archives or drops them, with a shadow mode that measures before anything is removed.
+- [logspend](https://github.com/hamarshehmhmd/logspend) - CLI that groups a log sample into patterns, prices each at Datadog, CloudWatch, New Relic or Grafana Cloud rates, and generates OpenTelemetry Collector, Vector or Fluent Bit drop/sample rules, with a simulate step that fails CI if any warn/error line would be dropped.
 
 ## 7. Storage
 
@@ -338,6 +343,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [PromPilot](https://github.com/ismailperim/prompilot) - Self-hosted assistant that turns natural-language requests into Prometheus dashboards and exports them as Grafana JSON.
 - [Oxynote](https://github.com/oxynote/oxynote) - Self-hosted documentation workspace where pages embed live Prometheus charts next to the text explaining them, with draft review for runbooks.
 - [RKE2 observability pack](https://github.com/lbarrosby/rke2-observability-pack) - Grafana dashboards and Prometheus alerts for RKE2 clusters: control plane, embedded etcd and its snapshots, certificates, networking, ingress, and cost per namespace with or without OpenCost.
+- [NetCockpit](https://github.com/B2ZO0/netcockpit) - Self-hosted network monitoring cockpit for IT teams, built on Prometheus, Grafana, Loki and Zabbix: live network map, servers, VMware and Proxmox, alerts and a TV wall screen.
 
 ### Tracing
 
@@ -380,6 +386,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [maintenant](https://maintenant.dev/) - Self-hosted monitoring for Docker, Swarm and Kubernetes covering container discovery, endpoint and TLS checks, cron heartbeats, logs, image updates and a status page, in a single Go binary.
 - [SolidPing](https://solidping.io) - Open-source, self-hostable uptime monitoring with 40 check types, multi-region workers, private agents, status pages, incidents and on-call escalation. Single Go binary (AGPL-3.0).
 - [gha-deadman](https://github.com/GeiserX/gha-deadman) - Dead-man's switch that runs on GitHub Actions, free on a public repository. Probes a URL on a schedule from outside your network and sends Telegram alerts when it goes down, reminders while it stays down, and one on recovery.
+- [SiteWatch Action](https://github.com/linhchicot/sitewatch-action) - Zero-dependency GitHub Action that fails CI or a scheduled workflow when a public page returns the wrong status, loses expected text, changes content hash, or its TLS certificate nears expiry. MIT licensed.
 - [Pingstack](https://pingstack.io) - Heartbeat monitoring for cron jobs and scheduled tasks, plus website, TCP, DNS, SSL certificate and domain expiry checks from multiple regions, with hosted status pages, a REST API and an MCP server. Free plan includes 15 checks at 5-minute intervals and 1 status page.
 - [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted website uptime and response-time monitoring with TLS certificate expiry, domain registration expiry, and public status pages.
 - [WatchFor](https://watchfor.io/) - Uptime, API, SSL, DNS and cron heartbeat monitoring from 20 locations, Linux server monitoring through an open-source agent, on-call schedules and hosted status pages, with a REST API and an MCP server. Free plan includes 15 monitors.
@@ -439,12 +446,14 @@ Tools for rocessing the system data.
 
 - [dead-mans-switch](https://github.com/jimy-r/dead-mans-switch) - Sentinel-freshness checker for scheduled jobs that alerts on missing success instead of on errors.
 - [SLO Error Budget Calculator](https://github.com/kkkevins/slo-error-budget-calculator) - Browser-based SLO error budget and burn-rate calculator that generates multiwindow, multi-burn-rate Prometheus alerting rules.
+- [anypush-alertmanager](https://github.com/anypush/anypush-alertmanager) - Alertmanager webhook receiver that sends alerts to a phone with Ack and Snooze; Ack creates a silence while the alert fires. MIT bridge, delivery through the hosted anypush app.
 
 ### Triggers
 
 - [Odin](https://github.com/theycallmemac/odin) - A programmable, observable and distributed job orchestration system.
 - [prometheus-am-executor](https://github.com/imgix/prometheus-am-executor) - HTTP server that receives alerts from the Prometheus Alertmanager and executes a given command with alert details set as environment variables.
 - [Akmatori](https://github.com/akmatori/akmatori) - Open source (Apache-2.0), self-hosted AIOps platform that receives alerts from Alertmanager, PagerDuty, Grafana, Datadog and Zabbix webhooks, runs an LLM agent investigation through tools such as SSH, Kubernetes and VictoriaMetrics, and puts risky remediation actions behind approval in the UI or Slack.
+- [HauntOps](https://github.com/codzz/HauntOps) - Open source (MIT), self-hosted incident investigator that opens incidents from Alertmanager and Grafana alerts, maps stack traces to the commits that changed the code, runs the repository's own tests before and after the suspect commit, and ranks root-cause hypotheses with links to the evidence behind each. Messages to Jira or Slack wait for human approval.
 
 ### Anomalies Detection
 
@@ -486,6 +495,7 @@ As LLMs and AI agents become core to modern applications, observability for thes
 - [Heron](https://github.com/Netis/heron) - Passive, SDK-free observability for LLM and agent traffic. Reconstructs agent turns and service topology from post-TLS HTTP on the wire — no SDK and no proxy in the request path. Decodes OpenAI/Anthropic/Gemini, folds multi-leg proxy hops, auto-classifies vLLM/SGLang/Ollama backends. Single static binary with embedded console, Apache-2.0.
 - [Voight](https://voight.xyz) - Real-time LLM observability platform. Drop-in SDK wrappers for OpenAI, Anthropic, Vercel AI SDK + hooks for Claude Code and Cursor capture prompts, tokens, cache reads, tool calls, cost, latency, and errors. OpenTelemetry-compatible via `otel: true` opt-in.
 - [Latitude](https://github.com/latitude-dev/latitude-llm) - Open-source LLM observability and evaluation platform. Traces, monitors, and evaluates AI agents in production, clusters failures into issues, and generates evals from real-world failures. Built on OpenTelemetry with OpenInference and OpenLLMetry support.
+- [OpenSpans](https://github.com/openspans/openspans) - Open-source router for AI agent traces. Receives OpenTelemetry spans once and delivers them to Langfuse, Braintrust, Datadog, LangSmith, S3 and other destinations, with sampling, filtering and PII redaction set per destination.
 - [telemetry.dev](https://telemetry.dev) - OpenTelemetry-native observability for LLM and agent apps: per-span tokens, cost, latency, and errors from any OTLP exporter.
 - [SourceryKit](https://github.com/ProvablyAI/sourcerykit) - Observability and governance for AI agent egress. Logs every outbound request and MCP handoff and verifies each against a source of truth with a zero-knowledge proof, blocking anything not on the trusted allow-list. Python SDK (source-available) with a hosted verification backend.
 - [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) - Isolated evaluation layer for agent runs. Normalizes every case into one attempt contract, runs each candidate in a private fresh-repository workspace, and evaluates retained evidence with ordered deterministic and/or LLM profiles; workspace receipts, repository manifests, and terminals stay hash-linked, and records are immutable. Installs via npm as @yylo/benchmark.
@@ -494,6 +504,12 @@ As LLMs and AI agents become core to modern applications, observability for thes
 - [Rius](https://www.glassflow.ai/rius) - Managed OpenTelemetry-native observability for AI agents from GlassFlow. Traces LLM calls, tool calls and agent steps with cost per call, alerts on recurring errors, swallowed errors and tool loops, and traces Claude Code, Codex and Cursor sessions. Ingests plain OTLP and normalizes OpenTelemetry GenAI, OpenLLMetry, OpenInference and Vercel AI SDK spans. MIT SDKs (Python, TypeScript) with a hosted backend.
 - [Speakeasy control plane](https://github.com/speakeasy-api/gram) - MCP gateway and agent observability platform with tool-call audit logs, identity-enriched telemetry, and OpenTelemetry ingestion and export.
 - [MCPOp](https://github.com/jangtrinh/mcpop) - Stdio proxy for MCP servers that records JSON-RPC traffic to local SQLite and flags repeated failed tool calls, arguments that break the tool schema, and slow calls, with a localhost dashboard and replay of recorded calls. Single Go binary, source-available (PolyForm Shield 1.0.0).
+- [realornoise](https://github.com/ajaysurya1221/agent-reliability-ci) - Local CLI that compares recent Claude Code and Codex session logs with earlier days on recorded measures such as reasoning tokens per response and failed file edits, reporting REAL DROP, NO DROP or CANNOT TELL. It does not prove a quality loss or identify its cause. Apache-2.0.
+- [Agnost AI](https://agnost.ai/) - Managed, OpenTelemetry-native monitoring for AI agents in production: traces, conversation analysis, failure detection and fixes verified against past runs.
+- [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic evaluation runner for OpenTelemetry GenAI agent traces, A2A AgentCards, and MCP tool lists.
+- [Uncoil](https://github.com/Uncoil-dev/Uncoil) - Tracing for AI agents: each run is one timeline of model calls, tool calls, retries, tokens and cost, with the first failed step marked. TypeScript and Python SDKs (MIT) and OTLP/HTTP ingest.
+- [ctxflow.sh](https://ctxflow.sh/) - Context observability for AI agents and RAG pipelines: records the document, version, chunk and hash behind each retrieval and flags answers built on stale or deleted sources. OTLP/HTTP ingest; Apache-2.0 OpenTelemetry SDKs for Python, Node.js and PHP with a hosted backend.
+- [traceroot](https://github.com/traceroot-ai/traceroot) - Open-source AI agent improvement and observability platform. Traces model and tool calls, flags failing production runs with detectors, and runs evals against datasets. Self-hostable.
 
 ### Instrumentation & SDKs
 
@@ -516,6 +532,8 @@ As LLMs and AI agents become core to modern applications, observability for thes
 - [grafana-llmops-forge](https://github.com/alebgl77/grafana-llmops-forge) - CLI that generates AI/LLM observability dashboards from an existing Grafana, covering FinOps by provider, agents/RAG, and EU AI Act governance. Zero-dependency.
 - [Weckr](https://github.com/Ghiles3232/weckr-sdks) - Cost and margin attribution per end customer rather than per session. SDK wrappers for OpenAI, Anthropic, Gemini and Kimi tag each call with a user id, feature and plan; cost is recomputed server-side from token counts and compared against that user's plan price, and per-plan caps block or downgrade a call before the provider bills for it. Prompts and responses are never transmitted. MIT SDKs (TypeScript, Python) with a hosted backend.
 - [Caprock](https://github.com/dspv/caprock) - Local dashboard for Claude Code, Codex, OpenCode and Gemini CLI sessions. Shows live activity, token cost per repository and per model at API list prices, the 5-hour and weekly plan-limit windows, and alerts when a session repeats the same tool call; everything the agent wrote is searchable across sessions. Single Go binary with SQLite, loopback only, no telemetry, Apache-2.0.
+
+- [LLMBrake](https://github.com/llmbrake/llmbrake) - In-process TypeScript library that enforces a monthly USD budget per customer on OpenAI-compatible chat-completions calls (Anthropic via its OpenAI-compatible endpoint), downgrades to a cheaper model near the cap, and throws before the provider call at 100%.
 
 ## 11. GPU Observability
 
@@ -572,11 +590,12 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [Instrumental](https://instrumentalapp.com) - Real-time application and server monitoring.
 - [Kamon apm](https://kamon.io/apm/) - Point and click to find the endpoints, database queries, and API calls that affect your user's experience.
 - [Scouter](https://github.com/scouter-project/scouter) - Open source APM (Application Performance Management) tool.
-- [Netdata](https://www.netdata.cloud/) - Troubleshoot slowdowns and anomalies in your infrastructure with thousands of per-second metrics, meaningful visualizations, and insightful health alarms with zero configuration.
+- [Netdata](https://www.netdata.cloud/) - Full-stack observability built on OpenTelemetry traces, logs and per-second metrics, with anomaly detection and root cause analysis.
 - [Stagemonitor](https://www.stagemonitor.org/) - An open source solution to application performance monitoring for java server applications.
 - [Checkmk Server](https://checkmk.com/) - Monitor your entire hybrid IT infrastructure.
 - [Icinga](https://icinga.com/) - The Icinga stack spans six core strengths that cover all aspects of monitoring.
 - [Sentry](https://sentry.io/welcome/) - From error tracking to performance monitoring, developers can see what actually matters, solve quicker, and learn continuously about their applications - from the frontend to the backend.
+- [GlitchTip](https://glitchtip.com/) - Open source, Sentry-compatible error tracking that can be self-hosted, with uptime monitoring.
 - [Epure](https://github.com/epure-sh/epure) - Error tracking that keeps your Sentry SDK (change the DSN). Errors only, Rust + PostgreSQL, AGPL-3.0.
 - [OpenFault](https://github.com/OpenFault/openfault) - Self-hosted, Sentry-compatible error tracker. One container, SQLite, MCP-first.
 - [ForgeOps](https://getforgeops.net/) - Hosted error tracking with issue grouping, request traces, uptime checks and alerting, plus MIT-licensed SDKs for 20 languages and platforms.
@@ -603,6 +622,7 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [BetterDB Monitor](https://betterdb.com) - Monitoring for Valkey, Redis, and Dragonfly, with Prometheus and OpenTelemetry (OTLP) metrics export and OTLP ingest.
 - [KittyTrace](https://kittytrace.com/) - Self-hosted error tracking that takes events from existing Sentry SDKs. Runs on your own Cloudflare account (Workers and D1) or on a Linux server with Docker, and has a CLI that lets coding agents read issues, events and stack traces. One-time license.
 - [GenClass Runtime](https://github.com/genclass-dev/GenClass) - Open-source browser library that reports race conditions in web apps while they happen (stale responses landing over newer data, duplicate submits, failure storms), each with its evidence, using a small on-device model; report-only by default. Anonymous diagnostics are on by default on public hosts, off on localhost, and turned off with `telemetry: false`.
+- [DeadBro](https://www.deadbro.com/) - Hosted performance monitoring and error tracking for Ruby on Rails, with request traces, SQL timings and N+1 query detection. Free plan available.
 
 
 ## 13. Service Mesh
@@ -643,11 +663,13 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [Dash0](https://www.dash0.com/) - Modern OpenTelemetry Native Observability, built on CNCF Open Standards such as PromQL, Perses and OLTP with full cost control. Supports monitoring metrics, logs and traces. With dashboarding and alerting capabilities.
 - [Uptrack](https://uptrack.app) - Uptime monitoring with 30-second checks on the free tier, consecutive-check alert confirmation (multi-region majority vote), hosted status pages, and a built-in MCP server for AI-agent-driven incident triage. HTTP, SSL, TCP, DNS, Ping, Heartbeat, and Cron monitors.
 - [Rivana](https://rivana.io) - Storage-fleet monitoring for enterprise SSD/HDD fleets, tracking 10,000+ devices across thousands of hosts to surface latency and performance issues that generic monitoring and SMART alerts miss.
-- [Yorker](https://yorkermonitoring.com) - OpenTelemetry-native synthetic monitoring. Runs HTTP and Playwright browser checks and forwards each run as enriched OTLP (anomaly scoring, third-party attribution, W3C traceparent) to any OTel backend.
+- [Yorker](https://yorkermonitoring.com) - OpenTelemetry-native synthetic monitoring. Runs HTTP, Playwright browser and MCP server checks and forwards each run as enriched OTLP (anomaly scoring, third-party attribution, W3C traceparent) to any OTel backend.
 - [Monitorable](https://monitorable.io/) - Hosted Linux server monitoring built on OpenTelemetry. An open-source Collector-based agent sends host, Docker, systemd and SMART disk metrics over OTLP, with alerting in the service.
 - [Measure](https://measure.sh/) - Open-source mobile observability platform for monitoring and debugging crashes, ANRs, and performance issues across Android, iOS, Flutter, React Native, and Kotlin Multiplatform.
 - [Axiom](https://axiom.co/) - Modern machine data platform for high-volume OpenTelemetry logs, traces, metrics and other event data. Petabyte-scale, schema-less ingest on a fully managed event store.
 - [Tailcove](https://tailcove.dev/) - Hosted log management for application logs: search, live tail, alerts, error grouping, uptime monitors and status pages, with an MCP server so coding agents can read production errors. Free plan.
+- [LogDrop](https://logdrop.io/) - Mobile and web observability platform. SDKs for iOS, Android, React Native, Flutter and web collect crashes, logs, network requests, device context and performance data from real users' devices, with APM, backend infrastructure monitoring, anomaly detection and an MCP server for AI assistants.
+- [Waitcher](https://waitcher.dev/docs/) - Synthetic monitoring from your repository. HTTP, certificate, API and Playwright-based browser checks are declared in `waitcher.json` and deployed with a CLI, with screenshots, logs and traces kept for every run and hosted status pages. Free plan available.
 
 ## 15. Examples and Sandboxes
 
@@ -660,6 +682,8 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [OpenChainBench](https://github.com/ChainBench/OpenChainBench) - Open benchmark stack for Blockchain RPC providers. Multi-region harnesses scrape live tx-landing, latency and finality metrics; Next.js front-end exposes the dashboards and the raw Prometheus data ([website](https://openchainbench.com)).
 - [Forge](https://github.com/reliant-labs/forge) - Open-source Go + React framework and CLI with OpenTelemetry built in. `forge env up dev` starts a local OTel Collector, ClickHouse and HyperDX already receiving traces, metrics and logs, and `forge obs check` judges each deploy against its own telemetry.
 - [Prod Forge Backend](https://github.com/prod-forge/backend) - NestJS reference API with a local Prometheus, Loki, Tempo and Grafana stack on Docker Compose, structured logs with trace IDs and a script that verifies the pipeline end to end.
+- [SnowOps Labs](https://github.com/snowops-oss/snowopslabs) - Local Kubernetes lab with Prometheus, Grafana, Loki and Tempo installed, plus injected faults to diagnose from the metrics, logs and traces.
+- [Observability in a Box (OIB)](https://github.com/matijazezelj/oib) - Docker Compose observability sandbox with Prometheus, Loki, Tempo, Alloy and Grafana, plus instrumented application examples.
 
 ## 16. References
 
