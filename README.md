@@ -510,6 +510,7 @@ As LLMs and AI agents become core to modern applications, observability for thes
 - [Uncoil](https://github.com/Uncoil-dev/Uncoil) - Tracing for AI agents: each run is one timeline of model calls, tool calls, retries, tokens and cost, with the first failed step marked. TypeScript and Python SDKs (MIT) and OTLP/HTTP ingest.
 - [ctxflow.sh](https://ctxflow.sh/) - Context observability for AI agents and RAG pipelines: records the document, version, chunk and hash behind each retrieval and flags answers built on stale or deleted sources. OTLP/HTTP ingest; Apache-2.0 OpenTelemetry SDKs for Python, Node.js and PHP with a hosted backend.
 - [traceroot](https://github.com/traceroot-ai/traceroot) - Open-source AI agent improvement and observability platform. Traces model and tool calls, flags failing production runs with detectors, and runs evals against datasets. Self-hostable.
+- [obstack](https://github.com/ZiGudist/obstack) - Open-source observability for AI software. Joins API requests, agent steps, tool calls, LLM calls, logs and Kubernetes pods in one OpenTelemetry trace, with cost per request and an MCP server for coding agents. Self-hostable with Docker or Helm, AGPL-3.0.
 
 ### Instrumentation & SDKs
 
