@@ -47,6 +47,7 @@ This repo is not only for monitoring. As said Adrian Cole's in the talk about "[
 - [RMM Network Device Monitoring Acceptance Checklist](https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html) - Vendor-neutral checklist and CSV template for validating discovery, polling, data freshness, alert delivery, failure behavior, recovery, and operational ownership during a monitoring trial.
 - [The Three Pillars of Observability](https://learning.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html)
 - [AIOps Platforms and Tools Compared](https://aiagentsearch.ai/aiops-platforms-and-tools.html) - Comparison of eight AIOps platforms on self-hosting, OpenTelemetry support, approval before automated remediation, MCP support, and billing.
+- [From alert to root cause](https://github.com/ctlplne/probectl/blob/main/docs/journeys/alert-to-root-cause.md) - A worked incident triage guide using probectl to check a suspected cause against topology and recent changes.
 
 ## 2. General Tools
 
