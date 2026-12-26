@@ -247,6 +247,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [zeroreads](https://github.com/Bisman-Singh/zeroreads) - Finds the Loki log lines no logged query, alert or dashboard reads, proves it for each rule, and writes OpenTelemetry Collector, Vector or Fluent Bit configuration that aggregates, samples, archives or drops them, with a shadow mode that measures before anything is removed.
 - [logspend](https://github.com/hamarshehmhmd/logspend) - CLI that groups a log sample into patterns, prices each at Datadog, CloudWatch, New Relic or Grafana Cloud rates, and generates OpenTelemetry Collector, Vector or Fluent Bit drop/sample rules, with a simulate step that fails CI if any warn/error line would be dropped.
 - [CardiGauge](https://github.com/redpeak-software/cardigauge-action) - Offline static cardinality risk linter and CI gate for OpenTelemetry, Prometheus, Datadog, and PromQL metrics across Go, Python, JS/TS, and YAML.
+- [OpenTelemetry Collector error lookup](https://rahulranjan.org/2026/10/04/opentelemetry-collector-troubleshooting/) - Paste a Collector error message to find its cause and fix. Covers startup, connection, TLS, authentication and queue errors, reproduced with Collector contrib v0.167.0.
 
 ## 7. Storage
 
