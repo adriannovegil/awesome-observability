@@ -36,13 +36,12 @@ This repo is not only for monitoring. As said Adrian Cole's in the talk about "[
 - [12. GPU Observability](#12-gpu-observability)
 - [13. Service Mesh](#13-service-mesh)
 - [14. Uptime](#14-uptime)
-- [15. Application Performance Monitoring Solutions (APM)](#15-application-performance-monitoring-solutions-apm)
-- [16. Observability as a Service](#16-observability-as-a-service)
-- [17. Examples and Sandboxes](#17-examples-and-sandboxes)
-- [18. Documentation](#18-documentation)
-- [19. References](#19-references)
-- [20. License](#20-license)
-- [21. Contributing](#21-contributing)
+- [15. Observability Platforms](#15-observability-platforms)
+- [16. Examples and Sandboxes](#16-examples-and-sandboxes)
+- [17. Documentation](#17-documentation)
+- [18. References](#18-references)
+- [19. License](#19-license)
+- [20. Contributing](#20-contributing)
 
 ## 1. Best Practices
 
@@ -576,49 +575,30 @@ Tools for uptime, synthetic and status monitoring across websites, APIs and serv
 - [Gatus](https://github.com/TwiN/gatus) - Self-hosted health dashboard with HTTP, TCP, ICMP, and DNS checks defined as code and multi-channel alerting.
 - [NextReset](https://nextreset.ai/) - Independent, source-linked health and status tracker for AI services, including incident links and Codex reset history.
 
-## 15. Application Performance Monitoring Solutions (APM)
+## 15. Observability Platforms
 
-Application performance monitoring platforms and tools for tracing, error tracking, profiling and infrastructure visibility.
+Platforms and services for application and infrastructure observability, grouped by deployment model.
 
-- [servicenow - Cloud Observability](https://www.servicenow.com/products/observability.html) - Gain AI-powered insights to detect and quickly respond to changes in cloud-native and monolithic applications.
+### Self-hosted
+
 - [DeepFlow](https://github.com/deepflowio/deepflow) - Implemented Zero Code data collection with eBPF for metrics, distributed tracing, request logs and function profiling, and is further integrated with SmartEncoding to achieve Full Stack correlation and efficient access to all observability data.
 - [DataBuff](https://github.com/databufflabs/databuff) - Open-source AI-native OpenTelemetry APM with an LLM-powered multi-agent workspace for querying traces, service topology, RED metrics, and alerts in natural language.
 - [coroot](https://coroot.com/) - Open-source eBPF-based observability tool that turns telemetry data into actionable insights, helping you identify and resolve application issues quickly.
 - [robusta](https://home.robusta.dev/) - Unified Kubernetes  monitoring, observability, and operations.
 - [Odigos](https://odigos.io/) - Production context platform for observability, security, and coding-agent workflows.
-- [Kloudfuse](https://www.kloudfuse.com/) - Single unified observability platform for metrics, events, logs and traces.
-- [BugSnag Distributed Tracing](https://www.bugsnag.com/distributed-tracing/) - Distributed tracing to inspect performance bottlenecks and errors across microservices.
 - [Zabbix](https://github.com/zabbix/zabbix) - Real-time monitoring of IT components and services, such as networks, servers, VMs, applications and the cloud.
-- [Apica](https://www.apica.io/) - Telemetry pipeline for observability data that controls cost and scales for AI workloads.
-<!--lint ignore double-link-->
-- [Epsagon](https://github.com/epsagon) - Application Monitoring Built for Containers and Serverless.
-- [Chronosphere](https://chronosphere.io/) - Scalable, reliable, and customizable monitoring solution built for cloud-native applications.
 - [Centreon](https://www.centreon.com/) - Business-aware and AIOps-ready IT Monitoring.
-- [catchpoint](https://www.catchpoint.com/) - From the edge to the cloud, our proactive observability platform gives you the power to fix problems before your users notice.
-- [Blue Matador](https://www.bluematador.com/) - Easiest and fastest way to monitor your cloud environments on the market.
-Just provide your read-only credentials and start getting insights in minutes.
-- [Aternity](https://www.riverbed.com/products/application-performance-monitoring/) - Simplified high-definition APM visibility leveraging Real User Monitoring, Synthetic Monitoring, and OpenTelemetry, that is scalable, easy to use and deploy, and unifies insights across end users, applications, networks, and the cloud-native ecosystem.
-- [SolarWinds Observability](https://www.solarwinds.com/solarwinds-observability) - Cloud, on-prem and hybrid observability with application and infrastructure monitoring.
 - [Pixie](https://docs.px.dev/) - Open source observability tool for Kubernetes applications. Pixie uses eBPF to automatically capture telemetry data without the need for manual instrumentation.
 - [swagger-stats](https://swaggerstats.io/) - API Telemetry and APM.
 - [Cloudprober](https://github.com/google/cloudprober) - An active monitoring software to detect failures before your customers do.
 - [Hubble](https://github.com/cilium/hubble) - Network, Service & Security Observability for Kubernetes.
 - [DeepOps](https://github.com/origin-brain/deepops) - Observe any stack, any service and any data using your preferred UI components.
-- [Last9](https://last9.io/) - OpenTelemetry-native observability platform for APM, metrics, logs, and traces, built to handle high-cardinality telemetry at scale.
 - [SigNoz](https://github.com/SigNoz/signoz) - Monitor your applications and troubleshoot problems in your deployed applications, an open-source alternative to DataDog, New Relic, etc.
 - [OpenObserve](https://github.com/openobserve/openobserve) - Open source observability platform for logs, metrics, traces and RUM, shipped as a single binary that stores data as Parquet on object storage.
 - [SkyWalking](https://skywalking.apache.org/) - Application performance monitor tool for distributed systems, especially designed for microservices, cloud native and container-based (Docker, Kubernetes, Mesos) architectures.
 - [Pinpoint](https://github.com/pinpoint-apm/pinpoint) - APM (Application Performance Management) tool for large-scale distributed systems written in Java / PHP/PYTHON.
 - [Falcon Plus](https://github.com/open-falcon/falcon-plus) - An open-source and enterprise-level monitoring system.
-- [Dynatrace APM](https://www.dynatrace.com/platform/application-observability/) - Best-in-class APM from the category leader. Ensure application performance, innovate faster, collaborate efficiently, and deliver more value with dramatically less effort.
 - [Elastic APM](https://www.elastic.co/es/apm) - Application performance monitoring system built on the Elastic Stack.
-- [DataDog](https://www.datadoghq.com/) - Unified Monitoring For Metrics, Traces, & Logs.
-- [Middleware](https://middleware.io/) - Full stack observability solution with real-time monitoring and diagnostics.
-- [Honeycomb](https://www.honeycomb.io/) - Give all software engineering teams the observability they need to eliminate toil and delight their users.
-- [NewRelic](https://newrelic.com/) - Complete view of your applications and operating environment.
-- [AppDynamics](https://www.splunk.com/en_us/products/observability.html) - Business and application performance monitoring, now part of Splunk Observability.
-- [Instrumental](https://www.expectedbehavior.com/products/instrumental/) - Real-time application and server monitoring.
-- [Kamon apm](https://kamon.io/apm/) - Point and click to find the endpoints, database queries, and API calls that affect your user's experience.
 - [Scouter](https://github.com/scouter-project/scouter) - Open source APM (Application Performance Management) tool.
 - [Netdata](https://www.netdata.cloud/) - Full-stack observability built on OpenTelemetry traces, logs and per-second metrics, with anomaly detection and root cause analysis.
 - [Stagemonitor](https://www.stagemonitor.org/) - An open source solution to application performance monitoring for java server applications.
@@ -628,45 +608,57 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [GlitchTip](https://glitchtip.com/) - Open source, Sentry-compatible error tracking that can be self-hosted, with uptime monitoring.
 - [Epure](https://github.com/epure-sh/epure) - Error tracking that keeps your Sentry SDK (change the DSN). Errors only, Rust + PostgreSQL, AGPL-3.0.
 - [OpenFault](https://github.com/OpenFault/openfault) - Self-hosted, Sentry-compatible error tracker. One container, SQLite, MCP-first.
-- [ForgeOps](https://getforgeops.net/) - Hosted error tracking with issue grouping, request traces, uptime checks and alerting, plus MIT-licensed SDKs for 20 languages and platforms.
 - [Nagios](https://www.nagios.com/) - Computer system, network and infrastructure monitoring software application.
 - [Sensu](https://sensu.io/) - The Observability Pipeline that delivers monitoring as code on any cloud.
 - [Kieker](https://kieker-monitoring.net/) - Monitoring, analysis and tool integration.
 - [Soda Sql](https://github.com/sodadata/soda-sql) - Data profiling, testing, and monitoring for SQL accessible data.
-<!--lint ignore double-link-->
-- [Sematext Cloud](https://sematext.com/) - Infrastructure, log, and digital experience monitoring with service and log auto-discovery. Basic plan is free.
-- [TraceKit](https://tracekit.dev) - Lightweight APM combining distributed tracing, live breakpoints, and session replay. Built on OpenTelemetry with SDKs for 13+ languages (frontend to backend).
-- [Apitally](https://apitally.io) - API monitoring, analytics, and request logging for REST APIs, with lightweight open-source SDKs for Python, Node.js, Go, .NET, and Java.
-- [groundcover](https://www.groundcover.com/) - eBPF-based observability platform for Kubernetes with logs, metrics, traces, and APM; deployed entirely inside the user's own cloud (BYOC) for data residency.
-- [CoreDash](https://coredash.app) - Real user monitoring for Core Web Vitals (LCP, INP, CLS, TTFB, FCP) with element level attribution, phase breakdowns, LoAF data, and a built in MCP server for AI agents. EU hosted, GDPR compliant.
 - [rrweb](https://github.com/rrweb-io/rrweb) - Open-source session replay library that records the DOM and user interactions as a typed JSON event stream and replays them. Powers the session replay features of Sentry, PostHog, Amplitude, and Highlight.
 - [App Health](https://github.com/sass-maker/app-health) - Privacy-first endpoint health for Node, Go, and OpenTelemetry services; projects only method, normalized route, status, duration, timestamp, and optional release into aggregate views.
-- [Muscula](https://muscula.com/) - Error tracking, centralized logging, uptime monitoring, and debugging platform with AI agent integration via Model Context Protocol (MCP) and CLI for modern applications and websites.
 - [Maple](https://maple.dev/) - OpenTelemetry-native observability platform for traces, logs, and metrics, backed by ClickHouse, with dashboards, alerting, error tracking, service maps, and an MCP server. Source-available under FSL-1.1-ALv2, and runs as a single local binary with an embedded ClickHouse.
-- [LogBrew](https://logbrew.co/en) - Hosted error tracking, logs, traces, and metrics with native OTLP ingest, errors grouped into issues linked to their traces and logs, alert rules, and a hosted MCP server for coding agents.
 - [Gotcha](https://github.com/OtezVikentiy/gotcha) - Self-hosted error tracking, distributed tracing, metrics, logs, profiling and uptime monitoring in a single Go binary on top of PostgreSQL and ClickHouse; accepts Sentry SDK and OTLP protocols. Apache-2.0.
-- [CronAlive](https://cronalive.com) - Cron job heartbeat monitoring with HTTP uptime checks verified from a second region and TLS expiry alerts. Free plan includes 10 checks, 5-minute intervals and 30 days of history.
 - [Micromegas](https://github.com/madesroches/micromegas) - Unified observability stack for logs, metrics and traces: low-overhead instrumentation, OTLP ingestion to Parquet, SQL analytics via DataFusion and FlightSQL, and Grafana or notebook front ends.
 - [Telemetry Tracker](https://github.com/Telemetry-Tracker/telemetry-tracker) - Open-source, self-hostable error tracker for side projects and small teams, with grouped errors, source maps and alerts.
 - [Replayowl](https://github.com/replayowl/replayowl) - Open-source, self-hosted session replay that records DOM changes, masked input and console errors; the server runs as one Cloudflare Worker or one Node process and keeps recordings in your own S3-compatible bucket.
-- [BetterDB Monitor](https://betterdb.com) - Monitoring for Valkey, Redis, and Dragonfly, with Prometheus and OpenTelemetry (OTLP) metrics export and OTLP ingest.
 - [KittyTrace](https://kittytrace.com/) - Self-hosted error tracking that takes events from existing Sentry SDKs. Runs on your own Cloudflare account (Workers and D1) or on a Linux server with Docker, and has a CLI that lets coding agents read issues, events and stack traces. One-time license.
 - [GenClass Runtime](https://github.com/genclass-dev/GenClass) - Open-source browser library that reports race conditions in web apps while they happen (stale responses landing over newer data, duplicate submits, failure storms), each with its evidence, using a small on-device model; report-only by default. Anonymous diagnostics are on by default on public hosts, off on localhost, and turned off with `telemetry: false`.
+- [NexClipper](https://github.com/NexClipper) - Full stack visibility and intelligence for cloud native applications.
+- [Geneos](https://www.itrsgroup.com/platform/geneos) - Real-time monitoring for all your environments in one platform.
+- [Measure](https://measure.sh/) - Open-source mobile observability platform for monitoring and debugging crashes, ANRs, and performance issues across Android, iOS, Flutter, React Native, and Kotlin Multiplatform.
+
+### SaaS
+
+- [servicenow - Cloud Observability](https://www.servicenow.com/products/observability.html) - Gain AI-powered insights to detect and quickly respond to changes in cloud-native and monolithic applications.
+- [BugSnag Distributed Tracing](https://www.bugsnag.com/distributed-tracing/) - Distributed tracing to inspect performance bottlenecks and errors across microservices.
+- [Apica](https://www.apica.io/) - Telemetry pipeline for observability data that controls cost and scales for AI workloads.
+- [Epsagon](https://github.com/epsagon) - Application Monitoring Built for Containers and Serverless.
+- [Chronosphere](https://chronosphere.io/) - Scalable, reliable, and customizable monitoring solution built for cloud-native applications.
+- [catchpoint](https://www.catchpoint.com/) - From the edge to the cloud, our proactive observability platform gives you the power to fix problems before your users notice.
+- [Blue Matador](https://www.bluematador.com/) - Easiest and fastest way to monitor your cloud environments on the market.
+- [Aternity](https://www.riverbed.com/products/application-performance-monitoring/) - Simplified high-definition APM visibility leveraging Real User Monitoring, Synthetic Monitoring, and OpenTelemetry, that is scalable, easy to use and deploy, and unifies insights across end users, applications, networks, and the cloud-native ecosystem.
+- [SolarWinds Observability](https://www.solarwinds.com/solarwinds-observability) - Cloud, on-prem and hybrid observability with application and infrastructure monitoring.
+- [Last9](https://last9.io/) - OpenTelemetry-native observability platform for APM, metrics, logs, and traces, built to handle high-cardinality telemetry at scale.
+- [Dynatrace APM](https://www.dynatrace.com/platform/application-observability/) - Best-in-class APM from the category leader. Ensure application performance, innovate faster, collaborate efficiently, and deliver more value with dramatically less effort.
+- [DataDog](https://www.datadoghq.com/) - Unified Monitoring For Metrics, Traces, & Logs.
+- [Middleware](https://middleware.io/) - Full stack observability solution with real-time monitoring and diagnostics.
+- [Honeycomb](https://www.honeycomb.io/) - Give all software engineering teams the observability they need to eliminate toil and delight their users.
+- [NewRelic](https://newrelic.com/) - Complete view of your applications and operating environment.
+- [AppDynamics](https://www.splunk.com/en_us/products/observability.html) - Business and application performance monitoring, now part of Splunk Observability.
+- [Instrumental](https://www.expectedbehavior.com/products/instrumental/) - Real-time application and server monitoring.
+- [Kamon apm](https://kamon.io/apm/) - Point and click to find the endpoints, database queries, and API calls that affect your user's experience.
+- [ForgeOps](https://getforgeops.net/) - Hosted error tracking with issue grouping, request traces, uptime checks and alerting, plus MIT-licensed SDKs for 20 languages and platforms.
+- [Sematext Cloud](https://sematext.com/) - Infrastructure, log and digital experience monitoring with service and log auto-discovery, website uptime, API and SSL certificate monitoring, status pages and scriptable multi-page user transaction monitoring. Basic plan is free.
+- [TraceKit](https://tracekit.dev) - Lightweight APM combining distributed tracing, live breakpoints, and session replay. Built on OpenTelemetry with SDKs for 13+ languages (frontend to backend).
+- [Apitally](https://apitally.io) - API monitoring, analytics, and request logging for REST APIs, with lightweight open-source SDKs for Python, Node.js, Go, .NET, and Java.
+- [CoreDash](https://coredash.app) - Real user monitoring for Core Web Vitals (LCP, INP, CLS, TTFB, FCP) with element level attribution, phase breakdowns, LoAF data, and a built in MCP server for AI agents. EU hosted, GDPR compliant.
+- [Muscula](https://muscula.com/) - Error tracking, centralized logging, uptime monitoring, and debugging platform with AI agent integration via Model Context Protocol (MCP) and CLI for modern applications and websites.
+- [LogBrew](https://logbrew.co/en) - Hosted error tracking, logs, traces, and metrics with native OTLP ingest, errors grouped into issues linked to their traces and logs, alert rules, and a hosted MCP server for coding agents.
+- [CronAlive](https://cronalive.com) - Cron job heartbeat monitoring with HTTP uptime checks verified from a second region and TLS expiry alerts. Free plan includes 10 checks, 5-minute intervals and 30 days of history.
+- [BetterDB Monitor](https://betterdb.com) - Monitoring for Valkey, Redis, and Dragonfly, with Prometheus and OpenTelemetry (OTLP) metrics export and OTLP ingest.
 - [DeadBro](https://www.deadbro.com/) - Hosted performance monitoring and error tracking for Ruby on Rails, with request traces, SQL timings and N+1 query detection. Free plan available.
-- [Loglane](https://loglane.dev) - OpenTelemetry-native observability platform for logs, traces and metrics that runs on your own Cloudflare account (Workers, R2 and Analytics Engine), with alerts, dashboards, error tracking, a service map and an MCP server. MIT licensed.
-
-
-## 16. Observability as a Service
-
-Hosted and managed observability services, from full-stack platforms to specialised logging, tracing, metrics and monitoring offerings.
-
 - [servicepilot](https://www.servicepilot.com/en/) - Modern monitoring platform.
 - [Instana](https://www.ibm.com/es-es/products/instana) - IBM® Instana® Observability is the gold standard of incident prevention with automated full-stack visibility, 1-second granularity and 3 seconds to notify.
-<!--lint ignore double-link-->
-- [Epsagon](https://github.com/epsagon) - Application Monitoring Built for Containers and Serverless.
 - [Mackerel](https://ja.mackerel.io/) - A SaaS server monitoring service with an intuitive UI, optimized for the cloud era, that fosters a culture of team-based system monitoring/operation.
 - [Grafana Cloud](https://grafana.com/products/cloud/?plcmt=nav-products-cta1&cta=cloud) - Composable observability platform, integrating metrics, traces and logs with Grafana.
-- [NexClipper](https://github.com/NexClipper) - Full stack visibility and intelligence for cloud native applications.
 - [Sysdig Prometheus](https://sysdig.com/products/monitor/) - Cloud scale monitoring solution with full Prometheus compatibility.
 - [WhaTap](https://whatap.io/en/) - Provides an integrated monitoring service for DevOps that analyzes application performance issue running on Kubernetes in real time.
 - [CloudWatch](https://aws.amazon.com/es/cloudwatch/) - Observability of your AWS resources and applications on AWS and on-premises.
@@ -675,7 +667,6 @@ Hosted and managed observability services, from full-stack platforms to speciali
 - [Azure Monitor](https://azure.microsoft.com/en-us/services/monitor/#overview) - Full observability into your applications, infrastructure, and network.
 - [Guance](https://www.guance.com) - China local "All in one" observability platform, it can integrate any open source collecting method.
 - [Alibaba Cloud Logs Service](https://www.alibabacloud.com/es/product/log-service) - Complete real-time data logging service that has been developed by Alibaba Group.
-<!--lint ignore double-link-->
 - [Graylog Cloud](https://www.graylog.org/) - Seamless log data collection, faster analysis, and the answers you need when you need them.
 - [CrowdStrike Falcon LogScale](https://www.crowdstrike.com/en-us/platform/next-gen-siem/falcon-logscale/) - Log management and streaming observability at scale.
 - [Mezmo](https://www.mezmo.com/) - Log management and telemetry pipeline platform.
@@ -684,21 +675,23 @@ Hosted and managed observability services, from full-stack platforms to speciali
 - [splunk](https://www.splunk.com/) - Extensible data platform powers unified security, full-stack observability and limitless custom applications.
 - [sumo logic](https://www.sumologic.com/) - Reduce downtime with real-time alerting, dashboards, and machine-learning-powered analytics for all three types of telemetry — logs, metrics, and traces.
 - [Tencent Cloud Log Service](https://cloud.tencent.com/product/cls) - Tencent is an internet service portal offering value-added internet, mobile, telecom, and online advertising services.
-- [Geneos](https://www.itrsgroup.com/platform/geneos) - Real-time monitoring for all your environments in one platform.
 - [Last9 Metrics](https://last9.io/metrics/) - High-cardinality time series metrics platform.
-<!--lint ignore double-link-->
-- [Sematext Cloud](https://sematext.com/) - Infrastructure and log monitoring with service and log auto-discovery. Basic plan is free. Website uptime, API, and SSL certificate monitoring. Includes status pages and scriptable multi-page user transaction monitoring, etc.
 - [Dash0](https://www.dash0.com/) - Modern OpenTelemetry Native Observability, built on CNCF Open Standards such as PromQL, Perses and OLTP with full cost control. Supports monitoring metrics, logs and traces. With dashboarding and alerting capabilities.
 - [Uptrack](https://uptrack.app) - Uptime monitoring with 30-second checks on the free tier, consecutive-check alert confirmation (multi-region majority vote), hosted status pages, and a built-in MCP server for AI-agent-driven incident triage. HTTP, SSL, TCP, DNS, Ping, Heartbeat, and Cron monitors.
 - [Rivana](https://rivana.io) - Storage-fleet monitoring for enterprise SSD/HDD fleets, tracking 10,000+ devices across thousands of hosts to surface latency and performance issues that generic monitoring and SMART alerts miss.
 - [Yorker](https://yorkermonitoring.com) - OpenTelemetry-native synthetic monitoring. Runs HTTP, Playwright browser and MCP server checks and forwards each run as enriched OTLP (anomaly scoring, third-party attribution, W3C traceparent) to any OTel backend.
 - [Monitorable](https://monitorable.io/) - Hosted Linux server monitoring built on OpenTelemetry. An open-source Collector-based agent sends host, Docker, systemd and SMART disk metrics over OTLP, with alerting in the service.
-- [Measure](https://measure.sh/) - Open-source mobile observability platform for monitoring and debugging crashes, ANRs, and performance issues across Android, iOS, Flutter, React Native, and Kotlin Multiplatform.
 - [Axiom](https://axiom.co/) - Modern machine data platform for high-volume OpenTelemetry logs, traces, metrics and other event data. Petabyte-scale, schema-less ingest on a fully managed event store.
 - [LogDrop](https://logdrop.io/) - Mobile and web observability platform. SDKs for iOS, Android, React Native, Flutter and web collect crashes, logs, network requests, device context and performance data from real users' devices, with APM, backend infrastructure monitoring, anomaly detection and an MCP server for AI assistants.
 - [Waitcher](https://waitcher.dev/docs/) - Synthetic monitoring from your repository. HTTP, certificate, API and Playwright-based browser checks are declared in `waitcher.json` and deployed with a CLI, with screenshots, logs and traces kept for every run and hosted status pages. Free plan available.
 
-## 17. Examples and Sandboxes
+### BYOC / Hybrid
+
+- [Kloudfuse](https://www.kloudfuse.com/) - Single unified observability platform for metrics, events, logs and traces.
+- [groundcover](https://www.groundcover.com/) - eBPF-based observability platform for Kubernetes with logs, metrics, traces, and APM; deployed entirely inside the user's own cloud (BYOC) for data residency.
+- [Loglane](https://loglane.dev) - OpenTelemetry-native observability platform for logs, traces and metrics that runs on your own Cloudflare account (Workers, R2 and Analytics Engine), with alerts, dashboards, error tracking, a service map and an MCP server. MIT licensed.
+
+## 16. Examples and Sandboxes
 
 Runnable demos, labs and sandboxes for learning and testing observability stacks and tools.
 
@@ -714,7 +707,7 @@ Runnable demos, labs and sandboxes for learning and testing observability stacks
 - [SnowOps Labs](https://github.com/snowops-oss/snowopslabs) - Local Kubernetes lab with Prometheus, Grafana, Loki and Tempo installed, plus injected faults to diagnose from the metrics, logs and traces.
 - [Observability in a Box (OIB)](https://github.com/matijazezelj/oib) - Docker Compose observability sandbox with Prometheus, Loki, Tempo, Alloy and Grafana, plus instrumented application examples.
 
-## 18. Documentation
+## 17. Documentation
 
 Books, papers, articles and talks for learning about observability and related practices.
 
@@ -734,7 +727,7 @@ Books, papers, articles and talks for learning about observability and related p
 
 - [Observability 3 Ways](https://speakerdeck.com/adriancole/observability-3-ways-logging-metrics-and-tracing) - Adrian Cole's talk on logging, metrics and tracing.
 
-## 19. References
+## 18. References
 
 Additional lists, repositories and reference material related to observability.
 
@@ -746,11 +739,11 @@ Additional lists, repositories and reference material related to observability.
 - https://landscape.cncf.io/
 - https://www.influxdata.com/products/
 
-## 20. License
+## 19. License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
 
-## 21. Contributing
+## 20. Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
 
