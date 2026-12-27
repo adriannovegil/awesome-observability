@@ -273,6 +273,8 @@ Databases and storage backends for telemetry data, from time series and logs to 
 - [kairosDB](http://kairosdb.github.io/) - Fast Time Series Database on Cassandra.
 - [Graphite](https://graphiteapp.org/) - Store numeric time-series data and render graphs of this data on demand.
 - [M3DB](https://www.m3db.io/) - Fully open source metrics platform built on M3DB, a distributed timeseries database.
+- [Thanos](https://thanos.io/) - Highly available Prometheus setup with long term storage capabilities.
+- [Cortex](https://github.com/cortexproject/cortex) - Horizontally scalable, highly available, multi-tenant, long term storage for Prometheus.
 - [Netflix Atlas](https://github.com/Netflix/atlas) - Atlas features in-memory data storage, allowing it to gather and report very large numbers of metrics, very quickly.
 - [TimescaleDB](https://www.tigerdata.com/) - PostgreSQL for time-series.
 - [QuestDB](https://questdb.com/) - The fastest open source time series database.
@@ -283,17 +285,13 @@ Databases and storage backends for telemetry data, from time series and logs to 
 
 - [Trickster](https://github.com/Comcast/trickster) - Open Source HTTP Reverse Proxy Cache and Time Series Dashboard Accelerator.
 
-### "Meta Projects" (data storage, multi-tenant, aggregation, high availability, etc)
+### Observability Backends
 
-- [qryn](https://qryn.metrico.in/) - Polyglot monitoring and observability.
+Self-hosted backends that ingest, store and query multiple telemetry signals such as metrics, logs and traces.
+
+- [qryn](https://qryn.metrico.in/) - Polyglot observability stack compatible with Loki, Prometheus, Tempo and Pyroscope for logs, metrics, traces and profiling.
 - [PulsusDB](https://github.com/digitalis-io/pulsusdb) - Open-source observability backend for metrics, logs and traces, using ClickHouse with OpenTelemetry ingestion and PromQL, LogQL and TraceQL query APIs.
-- [Promscale](https://github.com/timescale/promscale) - Unified metric and trace observability backend for Prometheus, Jaeger and OpenTelemetry built on PostgreSQL and TimescaleDB.
-- [M3](https://github.com/m3db/m3) - Distributed TSDB and Query Engine, Prometheus Sidecar, Metrics Aggregator, and more such as Graphite storage and query engine.
-- [Thanos](https://thanos.io/) - Highly available Prometheus setup with long term storage capabilities.
-- [Cortex](https://github.com/cortexproject/cortex) - Horizontally scalable, highly available, multi-tenant, long term storage for Prometheus.
 - [Observatorium](https://github.com/observatorium/observatorium) - This system will allow you to ingest, store and use common observability signals like metrics, logging and tracing.
-- [Opstrace](https://opstrace.com/) - The Opstrace Distribution is a secure, horizontally-scalable, open source observability platform that you can install in your cloud account.
-- [Apache HBase](https://hbase.apache.org/) - The Hadoop database, a distributed, scalable, big data store.
 
 ### Tracing
 
@@ -331,16 +329,11 @@ Databases and storage backends for telemetry data, from time series and logs to 
 - [RethinkDB](https://rethinkdb.com/) - Pushes JSON to your apps in realtime.
 - [SQLite](https://www.sqlite.org/index.html) - C-language library that implements a small, fast, self-contained, high-reliability, full-featured, SQL database engine.
 - [CouchDB](https://couchdb.apache.org/) - Seamless multi-master sync, that scales from Big Data to Mobile, with an Intuitive HTTP/JSON API and designed for Reliability.
+- [Apache HBase](https://hbase.apache.org/) - The Hadoop database, a distributed, scalable, big data store.
 
 ## 9. Visualization
 
 Tools for exploring, querying and displaying telemetry through dashboards, traces, logs and uptime views.
-
-### General & Tools
-
-- [ExplorViz](https://github.com/ExplorViz) - Live trace visualization for large software landscapes.
-- [Flame Graph](https://www.brendangregg.com/flamegraphs.html) - Visualization of profiled software, allowing the most frequent code-paths to be identified quickly and accurately.
-- [Flame Scope](https://github.com/Netflix/flamescope) - FlameScope is a visualization tool for exploring different time ranges as Flame Graphs.
 
 ### Dashboarding
 
@@ -410,6 +403,12 @@ Tools for exploring, querying and displaying telemetry through dashboards, trace
 - [Checkly](https://www.checklyhq.com/) - Synthetic monitoring for APIs and browsers with Playwright-based checks, defined as code.
 - [Gatus](https://github.com/TwiN/gatus) - Self-hosted health dashboard with HTTP, TCP, ICMP, and DNS checks defined as code and multi-channel alerting.
 - [NextReset](https://nextreset.ai/) - Independent, source-linked health and status tracker for AI services, including incident links and Codex reset history.
+
+### Other Visualization Tools
+
+- [ExplorViz](https://github.com/ExplorViz) - Live trace visualization for large software landscapes.
+- [Flame Graph](https://www.brendangregg.com/flamegraphs.html) - Visualization of profiled software, allowing the most frequent code-paths to be identified quickly and accurately.
+- [Flame Scope](https://github.com/Netflix/flamescope) - Visualization tool for exploring different time ranges as flame graphs.
 
 ## 10. Processing and Analyze and Act
 
