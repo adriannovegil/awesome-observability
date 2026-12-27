@@ -667,6 +667,7 @@ Platforms and services for application and infrastructure observability, grouped
 - [Azure Monitor](https://azure.microsoft.com/en-us/services/monitor/#overview) - Full observability into your applications, infrastructure, and network.
 - [Guance](https://www.guance.com) - China local "All in one" observability platform, it can integrate any open source collecting method.
 - [Alibaba Cloud Logs Service](https://www.alibabacloud.com/es/product/log-service) - Complete real-time data logging service that has been developed by Alibaba Group.
+<!--lint ignore double-link-->
 - [Graylog Cloud](https://www.graylog.org/) - Seamless log data collection, faster analysis, and the answers you need when you need them.
 - [CrowdStrike Falcon LogScale](https://www.crowdstrike.com/en-us/platform/next-gen-siem/falcon-logscale/) - Log management and streaming observability at scale.
 - [Mezmo](https://www.mezmo.com/) - Log management and telemetry pipeline platform.
