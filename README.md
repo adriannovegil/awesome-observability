@@ -186,7 +186,6 @@ The transport tools simply serve as transport pipelines for data. This includes 
 - [ØMQ](http://zeromq.org/) - Brokerless intelligent transport layer.
 - [ActiveMQ](http://activemq.apache.org/) - Powerful open source messaging and integration patterns server.
 - [Aeron](https://github.com/real-logic/Aeron) - Efficient reliable UDP unicast, UDP multicast, and IPC message transport.
-- [Apollo](http://activemq.apache.org/apollo/) - Faster, more reliable, easier to maintain messaging broker built from the foundations of the original ActiveMQ.
 - [Ascoltatori](https://github.com/mcollina/ascoltatori) - Pub/sub library for Node.
 - [Beanstalk](http://kr.github.io/beanstalkd/) - Simple, fast work queue.
 - [Disque](https://github.com/antirez/disque) - Distributed message broker.
@@ -265,9 +264,8 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [Graphite](https://graphiteapp.org/) - Store numeric time-series data and render graphs of this data on demand.
 - [M3DB](https://www.m3db.io/) - Fully open source metrics platform built on M3DB, a distributed timeseries database.
 - [Netflix Atlas](https://github.com/Netflix/atlas) - Atlas features in-memory data storage, allowing it to gather and report very large numbers of metrics, very quickly.
-- [TimescaleDB](https://www.timescale.com/) - PostgreSQL for time‑series.
+- [TimescaleDB](https://www.tigerdata.com/) - PostgreSQL for time-series.
 - [QuestDB](https://questdb.com/) - The fastest open source time series database.
-- [Metric Tank](https://github.com/grafana/metrictank) - Provides high availability and efficient long-term storage, retrieval, and processing for large-scale environments.
 - [GreptimeDB](https://github.com/GreptimeTeam/greptimedb) - Open-source, cloud-native observability database with unified SQL and PromQL support for metrics, logs, and traces.
 - [LynxDB](https://github.com/lynxbase/lynxdb) - Open-source, S3-native search and columnar analytics for unstructured data. Query Parquet and Iceberg in place with PPL, SQL and LogSQL. One static Go binary, Apache 2.0.
 
@@ -305,7 +303,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 ### Graph Database
 
 - [Neo4j](https://github.com/neo4j/neo4j) - Graphs for Everyone.
-- [ArangoDB](https://www.arangodb.com/) - Natively store data for graph, document and search needs.
+- [Arango](https://arango.ai/) - Contextual data platform for AI agents, assistants and applications, with graph, document and search data models.
 
 ### SQL Database
 
@@ -345,7 +343,6 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [Prometheus](https://prometheus.io/) - The Prometheus monitoring system and time series database.
 - [PromViz](https://github.com/nghialv/promviz) - Application that helps you visualize the traffic of your cluster from Prometheus data.
 - [Grafterm](https://github.com/slok/grafterm) - Visualize metrics dashboards on the terminal, like a simplified and minimalist version of Grafana for terminal.
-- [Grizzly](https://github.com/grafana/grizzly) - A utility for managing various observability resources with Jsonnet.
 - [PromPilot](https://github.com/ismailperim/prompilot) - Self-hosted assistant that turns natural-language requests into Prometheus dashboards and exports them as Grafana JSON.
 - [Oxynote](https://github.com/oxynote/oxynote) - Self-hosted documentation workspace where pages embed live Prometheus charts next to the text explaining them, with draft review for runbooks.
 - [RKE2 observability pack](https://github.com/lbarrosby/rke2-observability-pack) - Grafana dashboards and Prometheus alerts for RKE2 clusters: control plane, embedded etcd and its snapshots, certificates, networking, ingress, and cost per namespace with or without OpenCost.
@@ -369,13 +366,13 @@ In addition, collectors can have other responsibilities. For example, some expos
 ### Uptime
 
 - [API Status Check](https://apistatuscheck.com) - Free real-time status monitoring for 285 developer APIs across 29 categories, including AWS, Stripe, GitHub, and OpenAI. Track third-party API availability with alerts and status pages.
-- [BlueWave Uptime](https://github.com/bluewave-labs/bluewave-uptime) - Open-source, self-hosted monitoring tool built with React.js, Node.js, and MongoDB, designed to track server uptime, response times, and incidents in real-time with beautiful visualizations.
+- [Checkmate](https://github.com/bluewave-labs/Checkmate) - Open-source, self-hosted tool to track server hardware, uptime, response times and incidents in real time.
 - [Monitive](http://monitive.com) - Free for 1 service, checked every 10 minutes with unlimited email & twitter alerts.
 - [OutageDeck](https://outagedeck.com) - Third-party cloud and SaaS status monitoring with incident history, dependency stack checks, alerts, and a keyless JSON API.
 - [UptimeRobot](https://uptimerobot.com) - Free for 50 monitors, checked every 5 minutes.
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - Self-hosted uptime monitoring for HTTP(s), TCP, ping, DNS, push heartbeats and Docker containers, with status pages and notifications to 90+ services.
 - [Uptimeify.io](https://uptimeify.io) - Website and API monitoring with global uptime checks, instant alerts, and hosted status pages.
-- [OverOps](https://www.overops.com) - Provides Automated Root Cause (ARC) analysis to reduce the time to identify and fix critical production application errors.
+- [Harness AI SRE](https://www.harness.io/products/ai-sre) - AI-driven incident triage, contextual insights and root cause analysis.
 - [FlareWarden](https://flarewarden.com) - Uptime, content, dependency, and SSL monitoring with multi-region verification and status pages. Free plan includes 15 monitors, 5-minute checks, and 90 days of history.
 - [Oh Dear](https://ohdear.app) - Uptime, performance, SSL certificate, broken link, and DNS monitoring, with hosted status pages.
 - [Drumbeats](https://drumbeats.io) - Cron, heartbeat, and HTTP uptime monitoring for background jobs and services, with duration/hang alerts, concurrent-job correlation, incident management, and hosted status pages. Free for up to 50 monitors, 200K Beats/mo, no credit card. One curl ping instruments a job; no agent or SDK.
@@ -430,8 +427,8 @@ Tools for rocessing the system data.
 - [slo-burn-rate-alerts](https://github.com/oreondev/helm-charts/tree/main/charts/slo-burn-rate-alerts) - Helm chart that turns a list of SLOs into multi-window burn-rate alerts and recording rules for the Prometheus Operator.
 <!--lint ignore double-link-->
 - [Bosun](https://bosun.org/) - Is an open-source, MIT licensed, monitoring and alerting system.
-- [Last9](https://last9.io/docs/alert-group/) - Alert Studio for managing alerts with flexible grouping, routing, and correlation, built on top of OpenTelemetry signals.
-- [ElastAlert](https://github.com/Yelp/elastalert) - Easy & Flexible Alerting With Elasticsearch.
+- [Last9](https://last9.io/docs/alert-rules/) - Alert Studio for managing alerts with flexible grouping, routing, and correlation, built on top of OpenTelemetry signals.
+- [ElastAlert](https://github.com/YelpArchive/elastalert) - Easy & Flexible Alerting With Elasticsearch.
 <!--lint ignore double-link-->
 - [Haystack](https://expediadotcom.github.io/haystack/) - A resilient, scalable tracing and analysis system.
 - [Kapacitor](https://github.com/influxdata/kapacitor) - TICK stack, written in go.
@@ -495,7 +492,6 @@ As LLMs and AI agents become core to modern applications, observability for thes
 - [Agenta](https://github.com/Agenta-AI/agenta) - Open-source LLMOps platform for prompt playground, prompt management, LLM evaluation, and observability.
 - [Pydantic Logfire](https://github.com/pydantic/logfire) - AI observability platform for production LLM and agent systems. Built on OpenTelemetry with first-class Pydantic AI support.
 - [Nika](https://github.com/supernovae-st/nika) - Workflow engine for AI where observability is built into the runtime: every run emits a typed event stream and a hash-chained, tamper-evident trace (`nika trace verify` · `nika trace show`), with static cost floors before the run and per-task cost rows after. Local-first, single Rust binary, AGPL.
-- [Tuning Engines](https://www.tuningengines.com/) - AI control and observability layer for model, MCP, skill, workflow, policy, approval, state-reference, and outcome traces, with cost analytics and governed OpenAI-compatible routing.
 - [Traccia](https://traccia.ai) - Open-source observability and governance platform for AI agents. Integrates with OpenAI Agents SDK, CrewAI, LangChain, Claude Code, and more.
 - [Respan](https://www.respan.ai/) - Full-stack AI engineering platform for tracing agent workflows, evals with custom graders, prompt management, and an AI gateway routing 250+ models. Supports OTLP ingestion and framework integrations (OpenAI Agents SDK, Vercel AI, LangGraph, Mastra).
 - [Seerlens](https://github.com/eladser/seerlens) - Local-first, .NET-first observability and evals for LLM apps. Live tracing, cost in dollars against a budget, CI-gateable evals, and agent/MCP tool-call scoring. Built on OpenTelemetry with .NET, Python and JS SDKs.
@@ -530,7 +526,7 @@ As LLMs and AI agents become core to modern applications, observability for thes
 ### Cost & Usage Tracking
 
 - [Aether](https://github.com/connectchiragg/aether) - Local observability TUI for Claude Code and Codex. Tracks context, cost, tokens, duration, tools, compactions, agents, code changes, and per-request input attribution from provider-local session files.
-- [Manifest](https://github.com/mnfst/manifest) - Open-source real-time cost observability for AI agents. Tracks tokens, costs, messages, and model usage. Self-hostable, privacy-focused, and OTLP-native.
+- [LLM Gateway](https://github.com/mnfst/llm-gateway) - Open-source LLM gateway for routing and managing LLM traffic.
 - [onWatch](https://github.com/onllm-dev/onwatch) - Open-source Go CLI that tracks AI API quota usage across 7 providers. Background daemon with SQLite storage, Material Design 3 web dashboard, and zero telemetry.
 - [burn0](https://github.com/burn0-dev/burn0) - Open-source Node.js cost observability with one import. Auto-detects and tracks per-request costs for 50+ services (LLMs, SaaS, databases) via HTTP interception. Sub-millisecond overhead, local-first with optional cloud dashboard.
 - [agenttrace](https://github.com/luoyuctl/agenttrace) - TUI observability for AI coding agents. Tracks cost, tokens, tool failures, anomalies, health, and CI gates across Claude Code, Codex, Gemini CLI, Aider, and Cursor exports.
@@ -565,9 +561,9 @@ As GPU workloads become central to AI/ML production systems, observability at th
 - [robusta](https://home.robusta.dev/) - Unified Kubernetes  monitoring, observability, and operations.
 - [Odigos](https://odigos.io/) - Production context platform for observability, security, and coding-agent workflows.
 - [Kloudfuse](https://www.kloudfuse.com/) - Single unified observability platform for metrics, events, logs and traces.
-- [Aspecto](https://www.aspecto.io/) - Troubleshoot performance bottlenecks and errors within your microservices.
+- [BugSnag Distributed Tracing](https://www.bugsnag.com/distributed-tracing/) - Distributed tracing to inspect performance bottlenecks and errors across microservices.
 - [Zabbix](https://github.com/zabbix/zabbix) - Real-time monitoring of IT components and services, such as networks, servers, VMs, applications and the cloud.
-- [Circonus](https://www.circonus.com/) - Unified platform for monitoring and analyzing all of your metrics, infrastructure, and applications.
+- [Apica](https://www.apica.io/) - Telemetry pipeline for observability data that controls cost and scales for AI workloads.
 <!--lint ignore double-link-->
 - [Epsagon](https://github.com/epsagon) - Application Monitoring Built for Containers and Serverless.
 - [Chronosphere](https://chronosphere.io/) - Scalable, reliable, and customizable monitoring solution built for cloud-native applications.
@@ -576,26 +572,26 @@ As GPU workloads become central to AI/ML production systems, observability at th
 - [Blue Matador](https://www.bluematador.com/) - Easiest and fastest way to monitor your cloud environments on the market.
 Just provide your read-only credentials and start getting insights in minutes.
 - [Aternity](https://www.riverbed.com/products/application-performance-monitoring/) - Simplified high-definition APM visibility leveraging Real User Monitoring, Synthetic Monitoring, and OpenTelemetry, that is scalable, easy to use and deploy, and unifies insights across end users, applications, networks, and the cloud-native ecosystem.
-- [AppOptics](https://www.appoptics.com/) - Continuous monitoring built to scale with your applications for less downtime and lower resource usage.
+- [SolarWinds Observability](https://www.solarwinds.com/solarwinds-observability) - Cloud, on-prem and hybrid observability with application and infrastructure monitoring.
 - [Pixie](https://docs.px.dev/) - Open source observability tool for Kubernetes applications. Pixie uses eBPF to automatically capture telemetry data without the need for manual instrumentation.
 - [swagger-stats](https://swaggerstats.io/) - API Telemetry and APM.
 - [Cloudprober](https://github.com/google/cloudprober) - An active monitoring software to detect failures before your customers do.
 - [Hubble](https://github.com/cilium/hubble) - Network, Service & Security Observability for Kubernetes.
-- [Datav](https://github.com/datav-io/datav) - A modern apm solution for enterprise, an open-source alternative to DataDog, New Relic, etc.
+- [DeepOps](https://github.com/origin-brain/deepops) - Observe any stack, any service and any data using your preferred UI components.
 - [Last9](https://last9.io/) - OpenTelemetry-native observability platform for APM, metrics, logs, and traces, built to handle high-cardinality telemetry at scale.
 - [SigNoz](https://github.com/SigNoz/signoz) - Monitor your applications and troubleshoot problems in your deployed applications, an open-source alternative to DataDog, New Relic, etc.
 - [OpenObserve](https://github.com/openobserve/openobserve) - Open source observability platform for logs, metrics, traces and RUM, shipped as a single binary that stores data as Parquet on object storage.
 - [SkyWalking](https://skywalking.apache.org/) - Application performance monitor tool for distributed systems, especially designed for microservices, cloud native and container-based (Docker, Kubernetes, Mesos) architectures.
 - [Pinpoint](https://github.com/pinpoint-apm/pinpoint) - APM (Application Performance Management) tool for large-scale distributed systems written in Java / PHP/PYTHON.
 - [Falcon Plus](https://github.com/open-falcon/falcon-plus) - An open-source and enterprise-level monitoring system.
-- [dynatrace APM](https://www.dynatrace.com/platform/application-performance-monitoring/) - Best-in-class APM from the category leader. Ensure application performance, innovate faster, collaborate efficiently, and deliver more value with dramatically less effort.
+- [Dynatrace APM](https://www.dynatrace.com/platform/application-observability/) - Best-in-class APM from the category leader. Ensure application performance, innovate faster, collaborate efficiently, and deliver more value with dramatically less effort.
 - [Elastic APM](https://www.elastic.co/es/apm) - Application performance monitoring system built on the Elastic Stack.
 - [DataDog](https://www.datadoghq.com/) - Unified Monitoring For Metrics, Traces, & Logs.
 - [Middleware](https://middleware.io/) - Full stack observability solution with real-time monitoring and diagnostics.
 - [Honeycomb](https://www.honeycomb.io/) - Give all software engineering teams the observability they need to eliminate toil and delight their users.
 - [NewRelic](https://newrelic.com/) - Complete view of your applications and operating environment.
-- [AppDynamics](https://www.appdynamics.com/) - Business and application performance monitoring.
-- [Instrumental](https://instrumentalapp.com) - Real-time application and server monitoring.
+- [AppDynamics](https://www.splunk.com/en_us/products/observability.html) - Business and application performance monitoring, now part of Splunk Observability.
+- [Instrumental](https://www.expectedbehavior.com/products/instrumental/) - Real-time application and server monitoring.
 - [Kamon apm](https://kamon.io/apm/) - Point and click to find the endpoints, database queries, and API calls that affect your user's experience.
 - [Scouter](https://github.com/scouter-project/scouter) - Open source APM (Application Performance Management) tool.
 - [Netdata](https://www.netdata.cloud/) - Full-stack observability built on OpenTelemetry traces, logs and per-second metrics, with anomaly detection and root cause analysis.
@@ -621,7 +617,7 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [App Health](https://github.com/sass-maker/app-health) - Privacy-first endpoint health for Node, Go, and OpenTelemetry services; projects only method, normalized route, status, duration, timestamp, and optional release into aggregate views.
 - [Muscula](https://muscula.com/) - Error tracking, centralized logging, uptime monitoring, and debugging platform with AI agent integration via Model Context Protocol (MCP) and CLI for modern applications and websites.
 - [Maple](https://maple.dev/) - OpenTelemetry-native observability platform for traces, logs, and metrics, backed by ClickHouse, with dashboards, alerting, error tracking, service maps, and an MCP server. Source-available under FSL-1.1-ALv2, and runs as a single local binary with an embedded ClickHouse.
-- [LogBrew](https://logbrew.co/) - Hosted error tracking, logs, traces, and metrics with native OTLP ingest, errors grouped into issues linked to their traces and logs, alert rules, and a hosted MCP server for coding agents.
+- [LogBrew](https://logbrew.co/en) - Hosted error tracking, logs, traces, and metrics with native OTLP ingest, errors grouped into issues linked to their traces and logs, alert rules, and a hosted MCP server for coding agents.
 - [Gotcha](https://github.com/OtezVikentiy/gotcha) - Self-hosted error tracking, distributed tracing, metrics, logs, profiling and uptime monitoring in a single Go binary on top of PostgreSQL and ClickHouse; accepts Sentry SDK and OTLP protocols. Apache-2.0.
 - [CronAlive](https://cronalive.com) - Cron job heartbeat monitoring with HTTP uptime checks verified from a second region and TLS expiry alerts. Free plan includes 10 checks, 5-minute intervals and 30 days of history.
 - [Micromegas](https://github.com/madesroches/micromegas) - Unified observability stack for logs, metrics and traces: low-overhead instrumentation, OTLP ingestion to Parquet, SQL analytics via DataFusion and FlightSQL, and Grafana or notebook front ends.
@@ -645,7 +641,7 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [Instana](https://www.ibm.com/es-es/products/instana) - IBM® Instana® Observability is the gold standard of incident prevention with automated full-stack visibility, 1-second granularity and 3 seconds to notify.
 <!--lint ignore double-link-->
 - [Epsagon](https://github.com/epsagon) - Application Monitoring Built for Containers and Serverless.
-- [Mackerel](https://en.mackerel.io/) - A SaaS server monitoring service with an intuitive UI, optimized for the cloud era, that fosters a culture of team-based system monitoring/operation.
+- [Mackerel](https://ja.mackerel.io/) - A SaaS server monitoring service with an intuitive UI, optimized for the cloud era, that fosters a culture of team-based system monitoring/operation.
 - [Grafana Cloud](https://grafana.com/products/cloud/?plcmt=nav-products-cta1&cta=cloud) - Composable observability platform, integrating metrics, traces and logs with Grafana.
 - [NexClipper](https://github.com/NexClipper) - Full stack visibility and intelligence for cloud native applications.
 - [Sysdig Prometheus](https://sysdig.com/products/monitor/) - Cloud scale monitoring solution with full Prometheus compatibility.
@@ -658,15 +654,15 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [Alibaba Cloud Logs Service](https://www.alibabacloud.com/es/product/log-service) - Complete real-time data logging service that has been developed by Alibaba Group.
 <!--lint ignore double-link-->
 - [Graylog Cloud](https://www.graylog.org/) - Seamless log data collection, faster analysis, and the answers you need when you need them.
-- [humio](https://www.humio.com/) - Modern log management with streaming observability and affordable Unlimited Plans.
-- [logdna](https://www.logdna.com/) - A comprehensive log solution to control all of your log data.
+- [CrowdStrike Falcon LogScale](https://www.crowdstrike.com/en-us/platform/next-gen-siem/falcon-logscale/) - Log management and streaming observability at scale.
+- [Mezmo](https://www.mezmo.com/) - Log management and telemetry pipeline platform.
 - [loggly](https://www.loggly.com/) - See it all in one place. Dozens of log sources, no proprietary agents.
-- [SCALYR](https://www.scalyr.com/) - Log analytics - blazing fast at petabyte scale, feature rich at surprisingly low cost.
+- [SentinelOne DataSet](https://www.sentinelone.com/dataset/) - Log analytics and observability at petabyte scale.
 - [splunk](https://www.splunk.com/) - Extensible data platform powers unified security, full-stack observability and limitless custom applications.
 - [sumo logic](https://www.sumologic.com/) - Reduce downtime with real-time alerting, dashboards, and machine-learning-powered analytics for all three types of telemetry — logs, metrics, and traces.
 - [Tencent Cloud Log Service](https://cloud.tencent.com/product/cls) - Tencent is an internet service portal offering value-added internet, mobile, telecom, and online advertising services.
 - [Geneos](https://www.itrsgroup.com/platform/geneos) - Real-time monitoring for all your environments in one platform.
-- [Levitate](https://last9.io/levitate-tsdb) - A Time Series Data Warehouse and Cloud Native Monitoring Solution.
+- [Last9 Metrics](https://last9.io/metrics/) - High-cardinality time series metrics platform.
 <!--lint ignore double-link-->
 - [Sematext Cloud](https://sematext.com/) - Infrastructure and log monitoring with service and log auto-discovery. Basic plan is free. Website uptime, API, and SSL certificate monitoring. Includes status pages and scriptable multi-page user transaction monitoring, etc.
 - [Dash0](https://www.dash0.com/) - Modern OpenTelemetry Native Observability, built on CNCF Open Standards such as PromQL, Perses and OLTP with full cost control. Supports monitoring metrics, logs and traces. With dashboarding and alerting capabilities.
