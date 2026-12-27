@@ -34,9 +34,9 @@ This repo is not only for monitoring. As said Adrian Cole's in the talk about "[
 - [10. Processing and Analyze and Act](#10-processing-and-analyze-and-act)
 - [11. LLM & AI Observability](#11-llm--ai-observability)
 - [12. GPU Observability](#12-gpu-observability)
-- [13. Uptime](#13-uptime)
-- [14. Application Performance Monitoring Solutions (APM)](#14-application-performance-monitoring-solutions-apm)
-- [15. Service Mesh](#15-service-mesh)
+- [13. Service Mesh](#13-service-mesh)
+- [14. Uptime](#14-uptime)
+- [15. Application Performance Monitoring Solutions (APM)](#15-application-performance-monitoring-solutions-apm)
 - [16. Observability as a Service](#16-observability-as-a-service)
 - [17. Examples and Sandboxes](#17-examples-and-sandboxes)
 - [18. Documentation](#18-documentation)
@@ -531,7 +531,14 @@ As GPU workloads become central to AI/ML production systems, observability at th
 - [NVTOP](https://github.com/Syllo/nvtop) - Task monitor for GPUs and accelerators, similar to htop. Multi-vendor support: NVIDIA, AMD, Intel, Apple, Huawei Ascend, Qualcomm Adreno and more.
 - [piqc](https://github.com/paralleliq/piqc) - Model-aware GPU waste scanner for Kubernetes inference clusters. Detects tier misplacement, idle capacity, OOM risk, and CPU:GPU imbalance, each quantified in dollars. Read-only, deploys as a Kubernetes Job.
 
-## 13. Uptime
+## 13. Service Mesh
+
+Service mesh platforms with built-in telemetry, traffic control and observability features.
+
+- [Istio](https://istio.io/latest/docs/concepts/observability/) - Generates detailed telemetry for all service communications within a mesh.
+- [Kiali](https://www.kiali.io/) - Observability console for Istio with service mesh configuration capabilities. It helps you to understand the structure of your service mesh by inferring the topology, and also provides the health of your mesh.
+
+## 14. Uptime
 
 Tools for uptime, synthetic and status monitoring across websites, APIs and services.
 
@@ -569,7 +576,7 @@ Tools for uptime, synthetic and status monitoring across websites, APIs and serv
 - [Gatus](https://github.com/TwiN/gatus) - Self-hosted health dashboard with HTTP, TCP, ICMP, and DNS checks defined as code and multi-channel alerting.
 - [NextReset](https://nextreset.ai/) - Independent, source-linked health and status tracker for AI services, including incident links and Codex reset history.
 
-## 14. Application Performance Monitoring Solutions (APM)
+## 15. Application Performance Monitoring Solutions (APM)
 
 Application performance monitoring platforms and tools for tracing, error tracking, profiling and infrastructure visibility.
 
@@ -648,13 +655,6 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [DeadBro](https://www.deadbro.com/) - Hosted performance monitoring and error tracking for Ruby on Rails, with request traces, SQL timings and N+1 query detection. Free plan available.
 - [Loglane](https://loglane.dev) - OpenTelemetry-native observability platform for logs, traces and metrics that runs on your own Cloudflare account (Workers, R2 and Analytics Engine), with alerts, dashboards, error tracking, a service map and an MCP server. MIT licensed.
 
-
-## 15. Service Mesh
-
-Service mesh platforms with built-in telemetry, traffic control and observability features.
-
-- [Istio](https://istio.io/latest/docs/concepts/observability/) - Generates detailed telemetry for all service communications within a mesh.
-- [Kiali](https://www.kiali.io/) - Observability console for Istio with service mesh configuration capabilities. It helps you to understand the structure of your service mesh by inferring the topology, and also provides the health of your mesh.
 
 ## 16. Observability as a Service
 
