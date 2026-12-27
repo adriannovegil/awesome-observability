@@ -395,6 +395,8 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [Some Systems Operational](https://github.com/thumsl/somesystemsoperational) - Open source, self-hostable aggregator of the official status pages of 250+ cloud and SaaS providers, with 90-day incident history and a keyless JSON API.
 - [12happy](https://www.12hpy.com/) - Hosted uptime monitoring and status pages. Free for 50 monitors, checked every 5 minutes; each failure is confirmed from a second location before alerting.
 - [Upwatchly Verify Deployment](https://github.com/upWatchly/verify-action) - GitHub Action that runs existing Upwatchly HTTP, TCP, ping and Playwright monitors after a deployment and fails the job when a check fails or returns no result. MIT licensed; requires an Upwatchly plan with REST API access.
+- [Checkly](https://www.checklyhq.com/) - Synthetic monitoring for APIs and browsers with Playwright-based checks, defined as code.
+- [Gatus](https://github.com/TwiN/gatus) - Self-hosted health dashboard with HTTP, TCP, ICMP, and DNS checks defined as code and multi-channel alerting.
 
 ## 9. Processing and Analyze and Act
 
