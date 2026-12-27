@@ -517,6 +517,7 @@ As LLMs and AI agents become core to modern applications, observability for thes
 - [Caprock](https://github.com/dspv/caprock) - Local dashboard for Claude Code, Codex, OpenCode and Gemini CLI sessions. Shows live activity, token cost per repository and per model at API list prices, the 5-hour and weekly plan-limit windows, and alerts when a session repeats the same tool call; everything the agent wrote is searchable across sessions. Single Go binary with SQLite, loopback only, no telemetry, Apache-2.0.
 
 - [LLMBrake](https://github.com/llmbrake/llmbrake) - In-process TypeScript library that enforces a monthly USD budget per customer on OpenAI-compatible chat-completions calls (Anthropic via its OpenAI-compatible endpoint), downgrades to a cheaper model near the cap, and throws before the provider call at 100%.
+- [Kaeso](https://github.com/logicplanes/kaeso) - MIT Rust self-hosted AI gateway with hard or soft budgets and request logs that record cost and timing.
 
 ## 12. GPU Observability
 
