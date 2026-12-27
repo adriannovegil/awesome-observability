@@ -75,9 +75,6 @@ In the article you can see how with a few tools and in a short time, you can get
 
 There are many more commands and methodologies you can apply to drill deeper.
 
-- [NextReset](https://nextreset.ai/) - Independent AI service status resource with official incident source links and Codex reset history.
-
-
 ## 3. Collect
 
  Get any data – metrics, events, logs, traces – from everywhere – systems, sensors, queues, databases and networks.
@@ -403,6 +400,7 @@ Tools for exploring, querying and displaying telemetry through dashboards, trace
 - [Upwatchly Verify Deployment](https://github.com/upWatchly/verify-action) - GitHub Action that runs existing Upwatchly HTTP, TCP, ping and Playwright monitors after a deployment and fails the job when a check fails or returns no result. MIT licensed; requires an Upwatchly plan with REST API access.
 - [Checkly](https://www.checklyhq.com/) - Synthetic monitoring for APIs and browsers with Playwright-based checks, defined as code.
 - [Gatus](https://github.com/TwiN/gatus) - Self-hosted health dashboard with HTTP, TCP, ICMP, and DNS checks defined as code and multi-channel alerting.
+- [NextReset](https://nextreset.ai/) - Independent, source-linked health and status tracker for AI services, including incident links and Codex reset history.
 
 ## 9. Processing and Analyze and Act
 
