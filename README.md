@@ -34,14 +34,15 @@ This repo is not only for monitoring. As said Adrian Cole's in the talk about "[
 - [10. Processing and Analyze and Act](#10-processing-and-analyze-and-act)
 - [11. LLM & AI Observability](#11-llm--ai-observability)
 - [12. GPU Observability](#12-gpu-observability)
-- [13. Application Performance Monitoring Solutions (APM)](#13-application-performance-monitoring-solutions-apm)
-- [14. Service Mesh](#14-service-mesh)
-- [15. Observability as a Service](#15-observability-as-a-service)
-- [16. Examples and Sandboxes](#16-examples-and-sandboxes)
-- [17. Documentation](#17-documentation)
-- [18. References](#18-references)
-- [19. License](#19-license)
-- [20. Contributing](#20-contributing)
+- [13. Uptime](#13-uptime)
+- [14. Application Performance Monitoring Solutions (APM)](#14-application-performance-monitoring-solutions-apm)
+- [15. Service Mesh](#15-service-mesh)
+- [16. Observability as a Service](#16-observability-as-a-service)
+- [17. Examples and Sandboxes](#17-examples-and-sandboxes)
+- [18. Documentation](#18-documentation)
+- [19. References](#19-references)
+- [20. License](#20-license)
+- [21. Contributing](#21-contributing)
 
 ## 1. Best Practices
 
@@ -368,42 +369,6 @@ Tools for exploring, querying and displaying telemetry through dashboards, trace
 - [Vizceral](https://github.com/netflix/vizceral) - Component for displaying traffic data on a WebGL canvas. If a graph of nodes and edges with data about traffic volume is provided, it will render a traffic graph animating the connection volume between nodes.
 - [Novatec Service Dependency Graph Panel](https://github.com/NovatecConsulting/novatec-service-dependency-graph-panel) - A Grafana panel for visualizing a Service Dependency Graph.
 
-### Uptime
-
-- [API Status Check](https://apistatuscheck.com) - Free real-time status monitoring for 285 developer APIs across 29 categories, including AWS, Stripe, GitHub, and OpenAI. Track third-party API availability with alerts and status pages.
-- [Checkmate](https://github.com/bluewave-labs/Checkmate) - Open-source, self-hosted tool to track server hardware, uptime, response times and incidents in real time.
-- [Monitive](http://monitive.com) - Free for 1 service, checked every 10 minutes with unlimited email & twitter alerts.
-- [OutageDeck](https://outagedeck.com) - Third-party cloud and SaaS status monitoring with incident history, dependency stack checks, alerts, and a keyless JSON API.
-- [UptimeRobot](https://uptimerobot.com) - Free for 50 monitors, checked every 5 minutes.
-- [Uptime Kuma](https://github.com/louislam/uptime-kuma) - Self-hosted uptime monitoring for HTTP(s), TCP, ping, DNS, push heartbeats and Docker containers, with status pages and notifications to 90+ services.
-- [Uptimeify.io](https://uptimeify.io) - Website and API monitoring with global uptime checks, instant alerts, and hosted status pages.
-- [Harness AI SRE](https://www.harness.io/products/ai-sre) - AI-driven incident triage, contextual insights and root cause analysis.
-- [FlareWarden](https://flarewarden.com) - Uptime, content, dependency, and SSL monitoring with multi-region verification and status pages. Free plan includes 15 monitors, 5-minute checks, and 90 days of history.
-- [Oh Dear](https://ohdear.app) - Uptime, performance, SSL certificate, broken link, and DNS monitoring, with hosted status pages.
-- [Drumbeats](https://drumbeats.io) - Cron, heartbeat, and HTTP uptime monitoring for background jobs and services, with duration/hang alerts, concurrent-job correlation, incident management, and hosted status pages. Free for up to 50 monitors, 200K Beats/mo, no credit card. One curl ping instruments a job; no agent or SDK.
-- [Hyperping](https://hyperping.com) - Uptime, API, cron, and server monitoring from 18 locations, with on-call scheduling, escalation policies, and hosted status pages.
-- [Prismix](https://prismix.dev) - Real-time status monitoring and incident tracking for 75+ AI services (OpenAI, Anthropic, Cursor, Gemini). Free REST API at /api/v1/statuses, email/webhook alerts, 30-day uptime history.
-- [sunwatch](https://sunwatch.sunfamily.xyz) - Crypto-paid uptime monitoring for side projects. 3 free monitors; extras are $1/monitor/month via USDC on Base. Webhook alerts on down/up state changes. Open source.
-- [Merlonix](https://merlonix.com) - Uptime, SSL certificate, and DNS monitoring with white-label hosted status pages and a built-in MCP server for AI-agent access. Free plan includes 3 monitors, no credit card.
-- [LastPing](https://lastping.dev) - Dead man's switch monitoring for cron jobs, CI/CD pipelines and AI agents. A job checks in with one HTTP request after it runs; an incident opens when it goes silent, stalls or fails, with alerts to email, Slack, Discord, Telegram and webhooks. Free for individuals; includes an MCP server and a Terraform provider.
-- [Vivere](https://vivere.dev) - Heartbeat monitoring for cron jobs, scheduled automations and AI agents, with HTTP uptime checks and status pages. Free for up to 25 monitors.
-- [exit1.dev](https://exit1.dev) - Uptime monitoring for websites, APIs and servers with live probe timings, SSL and domain expiry alerts, and status pages. Free for 50 monitors, checked every 5 minutes.
-- [Visual Sentinel](https://visualsentinel.com) - Uptime, SSL, DNS history, performance and pixel-level visual monitoring in a real headless browser, with status pages and 10 alert channels including WhatsApp Business. Paid plans from $15/month.
-- [Fettle](https://fettle.sh) - HTTP, SSL, ping, TCP, DNS and cron heartbeat monitoring from multiple regions, with hosted status pages, a REST API on every plan and an MCP server. Free plan includes 20 monitors with 3-minute checks from a region of your choice.
-- [maintenant](https://maintenant.dev/) - Self-hosted monitoring for Docker, Swarm and Kubernetes covering container discovery, endpoint and TLS checks, cron heartbeats, logs, image updates and a status page, in a single Go binary.
-- [SolidPing](https://solidping.io) - Open-source, self-hostable uptime monitoring with 40 check types, multi-region workers, private agents, status pages, incidents and on-call escalation. Single Go binary (AGPL-3.0).
-- [gha-deadman](https://github.com/GeiserX/gha-deadman) - Dead-man's switch that runs on GitHub Actions, free on a public repository. Probes a URL on a schedule from outside your network and sends Telegram alerts when it goes down, reminders while it stays down, and one on recovery.
-- [SiteWatch Action](https://github.com/linhchicot/sitewatch-action) - Zero-dependency GitHub Action that fails CI or a scheduled workflow when a public page returns the wrong status, loses expected text, changes content hash, or its TLS certificate nears expiry. MIT licensed.
-- [Pingstack](https://pingstack.io) - Heartbeat monitoring for cron jobs and scheduled tasks, plus website, TCP, DNS, SSL certificate and domain expiry checks from multiple regions, with hosted status pages, a REST API and an MCP server. Free plan includes 15 checks at 5-minute intervals and 1 status page.
-- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted website uptime and response-time monitoring with TLS certificate expiry, domain registration expiry, and public status pages.
-- [WatchFor](https://watchfor.io/) - Uptime, API, SSL, DNS and cron heartbeat monitoring from 20 locations, Linux server monitoring through an open-source agent, on-call schedules and hosted status pages, with a REST API and an MCP server. Free plan includes 15 monitors.
-- [Some Systems Operational](https://github.com/thumsl/somesystemsoperational) - Open source, self-hostable aggregator of the official status pages of 250+ cloud and SaaS providers, with 90-day incident history and a keyless JSON API.
-- [12happy](https://www.12hpy.com/) - Hosted uptime monitoring and status pages. Free for 50 monitors, checked every 5 minutes; each failure is confirmed from a second location before alerting.
-- [Upwatchly Verify Deployment](https://github.com/upWatchly/verify-action) - GitHub Action that runs existing Upwatchly HTTP, TCP, ping and Playwright monitors after a deployment and fails the job when a check fails or returns no result. MIT licensed; requires an Upwatchly plan with REST API access.
-- [Checkly](https://www.checklyhq.com/) - Synthetic monitoring for APIs and browsers with Playwright-based checks, defined as code.
-- [Gatus](https://github.com/TwiN/gatus) - Self-hosted health dashboard with HTTP, TCP, ICMP, and DNS checks defined as code and multi-channel alerting.
-- [NextReset](https://nextreset.ai/) - Independent, source-linked health and status tracker for AI services, including incident links and Codex reset history.
-
 ### Other Visualization Tools
 
 - [ExplorViz](https://github.com/ExplorViz) - Live trace visualization for large software landscapes.
@@ -566,7 +531,45 @@ As GPU workloads become central to AI/ML production systems, observability at th
 - [NVTOP](https://github.com/Syllo/nvtop) - Task monitor for GPUs and accelerators, similar to htop. Multi-vendor support: NVIDIA, AMD, Intel, Apple, Huawei Ascend, Qualcomm Adreno and more.
 - [piqc](https://github.com/paralleliq/piqc) - Model-aware GPU waste scanner for Kubernetes inference clusters. Detects tier misplacement, idle capacity, OOM risk, and CPU:GPU imbalance, each quantified in dollars. Read-only, deploys as a Kubernetes Job.
 
-## 13. Application Performance Monitoring Solutions (APM)
+## 13. Uptime
+
+Tools for uptime, synthetic and status monitoring across websites, APIs and services.
+
+- [API Status Check](https://apistatuscheck.com) - Free real-time status monitoring for 285 developer APIs across 29 categories, including AWS, Stripe, GitHub, and OpenAI. Track third-party API availability with alerts and status pages.
+- [Checkmate](https://github.com/bluewave-labs/Checkmate) - Open-source, self-hosted tool to track server hardware, uptime, response times and incidents in real time.
+- [Monitive](http://monitive.com) - Free for 1 service, checked every 10 minutes with unlimited email & twitter alerts.
+- [OutageDeck](https://outagedeck.com) - Third-party cloud and SaaS status monitoring with incident history, dependency stack checks, alerts, and a keyless JSON API.
+- [UptimeRobot](https://uptimerobot.com) - Free for 50 monitors, checked every 5 minutes.
+- [Uptime Kuma](https://github.com/louislam/uptime-kuma) - Self-hosted uptime monitoring for HTTP(s), TCP, ping, DNS, push heartbeats and Docker containers, with status pages and notifications to 90+ services.
+- [Uptimeify.io](https://uptimeify.io) - Website and API monitoring with global uptime checks, instant alerts, and hosted status pages.
+- [Harness AI SRE](https://www.harness.io/products/ai-sre) - AI-driven incident triage, contextual insights and root cause analysis.
+- [FlareWarden](https://flarewarden.com) - Uptime, content, dependency, and SSL monitoring with multi-region verification and status pages. Free plan includes 15 monitors, 5-minute checks, and 90 days of history.
+- [Oh Dear](https://ohdear.app) - Uptime, performance, SSL certificate, broken link, and DNS monitoring, with hosted status pages.
+- [Drumbeats](https://drumbeats.io) - Cron, heartbeat, and HTTP uptime monitoring for background jobs and services, with duration/hang alerts, concurrent-job correlation, incident management, and hosted status pages. Free for up to 50 monitors, 200K Beats/mo, no credit card. One curl ping instruments a job; no agent or SDK.
+- [Hyperping](https://hyperping.com) - Uptime, API, cron, and server monitoring from 18 locations, with on-call scheduling, escalation policies, and hosted status pages.
+- [Prismix](https://prismix.dev) - Real-time status monitoring and incident tracking for 75+ AI services (OpenAI, Anthropic, Cursor, Gemini). Free REST API at /api/v1/statuses, email/webhook alerts, 30-day uptime history.
+- [sunwatch](https://sunwatch.sunfamily.xyz) - Crypto-paid uptime monitoring for side projects. 3 free monitors; extras are $1/monitor/month via USDC on Base. Webhook alerts on down/up state changes. Open source.
+- [Merlonix](https://merlonix.com) - Uptime, SSL certificate, and DNS monitoring with white-label hosted status pages and a built-in MCP server for AI-agent access. Free plan includes 3 monitors, no credit card.
+- [LastPing](https://lastping.dev) - Dead man's switch monitoring for cron jobs, CI/CD pipelines and AI agents. A job checks in with one HTTP request after it runs; an incident opens when it goes silent, stalls or fails, with alerts to email, Slack, Discord, Telegram and webhooks. Free for individuals; includes an MCP server and a Terraform provider.
+- [Vivere](https://vivere.dev) - Heartbeat monitoring for cron jobs, scheduled automations and AI agents, with HTTP uptime checks and status pages. Free for up to 25 monitors.
+- [exit1.dev](https://exit1.dev) - Uptime monitoring for websites, APIs and servers with live probe timings, SSL and domain expiry alerts, and status pages. Free for 50 monitors, checked every 5 minutes.
+- [Visual Sentinel](https://visualsentinel.com) - Uptime, SSL, DNS history, performance and pixel-level visual monitoring in a real headless browser, with status pages and 10 alert channels including WhatsApp Business. Paid plans from $15/month.
+- [Fettle](https://fettle.sh) - HTTP, SSL, ping, TCP, DNS and cron heartbeat monitoring from multiple regions, with hosted status pages, a REST API on every plan and an MCP server. Free plan includes 20 monitors with 3-minute checks from a region of your choice.
+- [maintenant](https://maintenant.dev/) - Self-hosted monitoring for Docker, Swarm and Kubernetes covering container discovery, endpoint and TLS checks, cron heartbeats, logs, image updates and a status page, in a single Go binary.
+- [SolidPing](https://solidping.io) - Open-source, self-hostable uptime monitoring with 40 check types, multi-region workers, private agents, status pages, incidents and on-call escalation. Single Go binary (AGPL-3.0).
+- [gha-deadman](https://github.com/GeiserX/gha-deadman) - Dead-man's switch that runs on GitHub Actions, free on a public repository. Probes a URL on a schedule from outside your network and sends Telegram alerts when it goes down, reminders while it stays down, and one on recovery.
+- [SiteWatch Action](https://github.com/linhchicot/sitewatch-action) - Zero-dependency GitHub Action that fails CI or a scheduled workflow when a public page returns the wrong status, loses expected text, changes content hash, or its TLS certificate nears expiry. MIT licensed.
+- [Pingstack](https://pingstack.io) - Heartbeat monitoring for cron jobs and scheduled tasks, plus website, TCP, DNS, SSL certificate and domain expiry checks from multiple regions, with hosted status pages, a REST API and an MCP server. Free plan includes 15 checks at 5-minute intervals and 1 status page.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted website uptime and response-time monitoring with TLS certificate expiry, domain registration expiry, and public status pages.
+- [WatchFor](https://watchfor.io/) - Uptime, API, SSL, DNS and cron heartbeat monitoring from 20 locations, Linux server monitoring through an open-source agent, on-call schedules and hosted status pages, with a REST API and an MCP server. Free plan includes 15 monitors.
+- [Some Systems Operational](https://github.com/thumsl/somesystemsoperational) - Open source, self-hostable aggregator of the official status pages of 250+ cloud and SaaS providers, with 90-day incident history and a keyless JSON API.
+- [12happy](https://www.12hpy.com/) - Hosted uptime monitoring and status pages. Free for 50 monitors, checked every 5 minutes; each failure is confirmed from a second location before alerting.
+- [Upwatchly Verify Deployment](https://github.com/upWatchly/verify-action) - GitHub Action that runs existing Upwatchly HTTP, TCP, ping and Playwright monitors after a deployment and fails the job when a check fails or returns no result. MIT licensed; requires an Upwatchly plan with REST API access.
+- [Checkly](https://www.checklyhq.com/) - Synthetic monitoring for APIs and browsers with Playwright-based checks, defined as code.
+- [Gatus](https://github.com/TwiN/gatus) - Self-hosted health dashboard with HTTP, TCP, ICMP, and DNS checks defined as code and multi-channel alerting.
+- [NextReset](https://nextreset.ai/) - Independent, source-linked health and status tracker for AI services, including incident links and Codex reset history.
+
+## 14. Application Performance Monitoring Solutions (APM)
 
 Application performance monitoring platforms and tools for tracing, error tracking, profiling and infrastructure visibility.
 
@@ -646,14 +649,14 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [Loglane](https://loglane.dev) - OpenTelemetry-native observability platform for logs, traces and metrics that runs on your own Cloudflare account (Workers, R2 and Analytics Engine), with alerts, dashboards, error tracking, a service map and an MCP server. MIT licensed.
 
 
-## 14. Service Mesh
+## 15. Service Mesh
 
 Service mesh platforms with built-in telemetry, traffic control and observability features.
 
 - [Istio](https://istio.io/latest/docs/concepts/observability/) - Generates detailed telemetry for all service communications within a mesh.
 - [Kiali](https://www.kiali.io/) - Observability console for Istio with service mesh configuration capabilities. It helps you to understand the structure of your service mesh by inferring the topology, and also provides the health of your mesh.
 
-## 15. Observability as a Service
+## 16. Observability as a Service
 
 Hosted and managed observability services, from full-stack platforms to specialised logging, tracing, metrics and monitoring offerings.
 
@@ -695,7 +698,7 @@ Hosted and managed observability services, from full-stack platforms to speciali
 - [LogDrop](https://logdrop.io/) - Mobile and web observability platform. SDKs for iOS, Android, React Native, Flutter and web collect crashes, logs, network requests, device context and performance data from real users' devices, with APM, backend infrastructure monitoring, anomaly detection and an MCP server for AI assistants.
 - [Waitcher](https://waitcher.dev/docs/) - Synthetic monitoring from your repository. HTTP, certificate, API and Playwright-based browser checks are declared in `waitcher.json` and deployed with a CLI, with screenshots, logs and traces kept for every run and hosted status pages. Free plan available.
 
-## 16. Examples and Sandboxes
+## 17. Examples and Sandboxes
 
 Runnable demos, labs and sandboxes for learning and testing observability stacks and tools.
 
@@ -711,7 +714,7 @@ Runnable demos, labs and sandboxes for learning and testing observability stacks
 - [SnowOps Labs](https://github.com/snowops-oss/snowopslabs) - Local Kubernetes lab with Prometheus, Grafana, Loki and Tempo installed, plus injected faults to diagnose from the metrics, logs and traces.
 - [Observability in a Box (OIB)](https://github.com/matijazezelj/oib) - Docker Compose observability sandbox with Prometheus, Loki, Tempo, Alloy and Grafana, plus instrumented application examples.
 
-## 17. Documentation
+## 18. Documentation
 
 Books, papers, articles and talks for learning about observability and related practices.
 
@@ -731,7 +734,7 @@ Books, papers, articles and talks for learning about observability and related p
 
 - [Observability 3 Ways](https://speakerdeck.com/adriancole/observability-3-ways-logging-metrics-and-tracing) - Adrian Cole's talk on logging, metrics and tracing.
 
-## 18. References
+## 19. References
 
 Additional lists, repositories and reference material related to observability.
 
@@ -743,11 +746,11 @@ Additional lists, repositories and reference material related to observability.
 - https://landscape.cncf.io/
 - https://www.influxdata.com/products/
 
-## 19. License
+## 20. License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
 
-## 20. Contributing
+## 21. Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
 
