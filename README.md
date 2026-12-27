@@ -23,34 +23,43 @@ This repo is not only for monitoring. As said Adrian Cole's in the talk about "[
 ## Contents
 
 - [1. Best Practices](#1-best-practices)
-- [2. General Tools](#2-general-tools)
-- [3. Collect](#3-collect)
-- [4. Load Generators and Synthetic Traffic](#4-load-generators-and-synthetic-traffic)
-- [5. Transport](#5-transport)
-- [6. Collector](#6-collector)
-- [7. Storage](#7-storage)
-- [8. Visualization](#8-visualization)
-- [9. Processing and Analyze and Act](#9-processing-and-analyze-and-act)
-- [10. LLM & AI Observability](#10-llm--ai-observability)
-- [11. GPU Observability](#11-gpu-observability)
-- [12. Application Performance Monitoring Solutions (APM)](#12-application-performance-monitoring-solutions-apm)
-- [13. Service Mesh](#13-service-mesh)
-- [14. Observability as a Service](#14-observability-as-a-service)
-- [15. Examples and Sandboxes](#15-examples-and-sandboxes)
-- [16. References](#16-references)
-- [17. License](#17-license)
-- [18. Contributing](#18-contributing)
+- [2. Standards & Specifications](#2-standards--specifications)
+- [3. General Tools](#3-general-tools)
+- [4. Collect](#4-collect)
+- [5. Load Generators and Synthetic Traffic](#5-load-generators-and-synthetic-traffic)
+- [6. Transport](#6-transport)
+- [7. Collector](#7-collector)
+- [8. Storage](#8-storage)
+- [9. Visualization](#9-visualization)
+- [10. Processing and Analyze and Act](#10-processing-and-analyze-and-act)
+- [11. LLM & AI Observability](#11-llm--ai-observability)
+- [12. GPU Observability](#12-gpu-observability)
+- [13. Application Performance Monitoring Solutions (APM)](#13-application-performance-monitoring-solutions-apm)
+- [14. Service Mesh](#14-service-mesh)
+- [15. Observability as a Service](#15-observability-as-a-service)
+- [16. Examples and Sandboxes](#16-examples-and-sandboxes)
+- [17. Documentation](#17-documentation)
+- [18. References](#18-references)
+- [19. License](#19-license)
+- [20. Contributing](#20-contributing)
 
 ## 1. Best Practices
 
-Reference material and practices for designing, operating and observing reliable systems.
+Practices, checklists and templates for designing, operating and observing reliable systems.
 
 - [Best practices for monitoring cloud applications](https://docs.microsoft.com/en-us/azure/architecture/best-practices/monitoring)
 - [RMM Network Device Monitoring Acceptance Checklist](https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html) - Vendor-neutral checklist and CSV template for validating discovery, polling, data freshness, alert delivery, failure behavior, recovery, and operational ownership during a monitoring trial.
-- [The Three Pillars of Observability](https://learning.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html)
-- [AIOps Platforms and Tools Compared](https://aiagentsearch.ai/aiops-platforms-and-tools.html) - Comparison of eight AIOps platforms on self-hosting, OpenTelemetry support, approval before automated remediation, MCP support, and billing.
 
-## 2. General Tools
+## 2. Standards & Specifications
+
+Specifications, protocols and conventions that define interoperable observability data and APIs.
+
+- [OpenTelemetry Specification](https://opentelemetry.io/docs/specs/otel/) - Vendor-neutral APIs, SDKs and protocols for traces, metrics, logs and baggage.
+- [OpenTelemetry Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/) - Standard names and attributes for common telemetry data.
+- [W3C Trace Context](https://www.w3.org/TR/trace-context/) - Standard HTTP headers for propagating trace context across services.
+- [Open Cybersecurity Schema Framework (OCSF)](https://schema.ocsf.io/) - Vendor-neutral schema for security and observability events.
+
+## 3. General Tools
 
 Lightweight tools and utilities for quickly inspecting and troubleshooting a system before adopting a full observability stack.
 
@@ -75,7 +84,7 @@ In the article you can see how with a few tools and in a short time, you can get
 
 There are many more commands and methodologies you can apply to drill deeper.
 
-## 3. Collect
+## 4. Collect
 
  Get any data – metrics, events, logs, traces – from everywhere – systems, sensors, queues, databases and networks.
 
@@ -150,7 +159,7 @@ There are many more commands and methodologies you can apply to drill deeper.
 - [kspan](https://github.com/weaveworks-experiments/kspan) - Turning Kubernetes Events into spans.
 - [KubeEye](https://github.com/kubesphere/kubeeye) - Aims to find various problems on Kubernetes, such as application misconfiguration (using Polaris), cluster components unhealthy and node problems (using Node-Problem-Detector).
 
-## 4. Load Generators and Synthetic Traffic
+## 5. Load Generators and Synthetic Traffic
 
 Tools that generate load or synthetic traffic to test, benchmark and validate systems and applications.
 
@@ -173,7 +182,7 @@ Tools that generate load or synthetic traffic to test, benchmark and validate sy
 - [Eventum](https://github.com/eventum-generator/eventum) - Data generation platform for producing synthetic event streams based on templates, scripts or log samples.
 - [MiniPerf](https://github.com/MaxoPerf/miniperf) - Deterministic AI tests for APIs, browsers and load, written in plain English and YAML. Also runs existing JMeter, k6, Gatling and Locust tests. Free and open source under Apache 2.0 License.
 
-## 5. Transport
+## 6. Transport
 
 The transport tools simply serve as transport pipelines for data. This includes messaging systems, proprietary protocols and exchange formats.
 
@@ -204,7 +213,7 @@ The transport tools simply serve as transport pipelines for data. This includes 
 - [Zenoh](https://zenoh.io/) - A low overhead, low latency, high throughput open-source protocol that blends traditional pub/sub with geo distributed storage, queries and computations for unifying data in motion, data at rest and computations.
 - [Edge Stream Hub](https://hyperi.io/edge-stream-hub/) - Collects, filters and secures data at the source. Sends the filtered data to DFE, a SIEM or S3.
 
-## 6. Collector
+## 7. Collector
 
 Receive data from the agents or instrumentation frameworks. The received data is usually persisted to some kind of storage or piped to another tool.
 
@@ -250,7 +259,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [OpenTelemetry Collector error lookup](https://rahulranjan.org/2026/10/04/opentelemetry-collector-troubleshooting/) - Paste a Collector error message to find its cause and fix. Covers startup, connection, TLS, authentication and queue errors, reproduced with Collector contrib v0.167.0.
 - [MetricGuard](https://github.com/Maffiay/metricguard) - Zero-dependency offline observability FinOps static linter CLI that detects high-cardinality metric labels across OpenTelemetry, Prometheus, Datadog, AWS CloudWatch, and Sentry Metrics with monthly blast-radius cost estimates and SARIF CI output.
 
-## 7. Storage
+## 8. Storage
 
 Databases and storage backends for telemetry data, from time series and logs to traces and graph data.
 
@@ -323,7 +332,7 @@ Databases and storage backends for telemetry data, from time series and logs to 
 - [SQLite](https://www.sqlite.org/index.html) - C-language library that implements a small, fast, self-contained, high-reliability, full-featured, SQL database engine.
 - [CouchDB](https://couchdb.apache.org/) - Seamless multi-master sync, that scales from Big Data to Mobile, with an Intuitive HTTP/JSON API and designed for Reliability.
 
-## 8. Visualization
+## 9. Visualization
 
 Tools for exploring, querying and displaying telemetry through dashboards, traces, logs and uptime views.
 
@@ -402,7 +411,7 @@ Tools for exploring, querying and displaying telemetry through dashboards, trace
 - [Gatus](https://github.com/TwiN/gatus) - Self-hosted health dashboard with HTTP, TCP, ICMP, and DNS checks defined as code and multi-channel alerting.
 - [NextReset](https://nextreset.ai/) - Independent, source-linked health and status tracker for AI services, including incident links and Codex reset history.
 
-## 9. Processing and Analyze and Act
+## 10. Processing and Analyze and Act
 
 Tools for processing system data.
 
@@ -478,7 +487,7 @@ Tools for processing system data.
 - [PySAD](https://github.com/selimfirat/pysad) - Python library for anomaly detection on streaming data, with online detectors that update one sample at a time.
 - [OpenSRE.in](https://opensre.in/) - Open-source (Apache-2.0), self-hosted AI SRE agent that queries Prometheus, Grafana, Datadog, Elasticsearch, Loki, Jaeger and other backends to investigate incidents and recalls similar past investigations from memory.
 
-## 10. LLM & AI Observability
+## 11. LLM & AI Observability
 
 As LLMs and AI agents become core to modern applications, observability for these systems has emerged as a discipline of its own. Unlike traditional APM, LLM observability focuses on __prompt tracing__, __token & cost tracking__, __evaluation & quality metrics__, and __agent workflow debugging__.
 
@@ -545,7 +554,7 @@ As LLMs and AI agents become core to modern applications, observability for thes
 
 - [LLMBrake](https://github.com/llmbrake/llmbrake) - In-process TypeScript library that enforces a monthly USD budget per customer on OpenAI-compatible chat-completions calls (Anthropic via its OpenAI-compatible endpoint), downgrades to a cheaper model near the cap, and throws before the provider call at 100%.
 
-## 11. GPU Observability
+## 12. GPU Observability
 
 As GPU workloads become central to AI/ML production systems, observability at the GPU level has emerged as a discipline of its own. Unlike traditional APM, GPU observability focuses on __CUDA tracing__, __causal chain analysis__ linking host kernel events to GPU latency, and __zero-config eBPF instrumentation__ for always-on production use.
 
@@ -558,7 +567,7 @@ As GPU workloads become central to AI/ML production systems, observability at th
 - [NVTOP](https://github.com/Syllo/nvtop) - Task monitor for GPUs and accelerators, similar to htop. Multi-vendor support: NVIDIA, AMD, Intel, Apple, Huawei Ascend, Qualcomm Adreno and more.
 - [piqc](https://github.com/paralleliq/piqc) - Model-aware GPU waste scanner for Kubernetes inference clusters. Detects tier misplacement, idle capacity, OOM risk, and CPU:GPU imbalance, each quantified in dollars. Read-only, deploys as a Kubernetes Job.
 
-## 12. Application Performance Monitoring Solutions (APM)
+## 13. Application Performance Monitoring Solutions (APM)
 
 Application performance monitoring platforms and tools for tracing, error tracking, profiling and infrastructure visibility.
 
@@ -638,14 +647,14 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [Loglane](https://loglane.dev) - OpenTelemetry-native observability platform for logs, traces and metrics that runs on your own Cloudflare account (Workers, R2 and Analytics Engine), with alerts, dashboards, error tracking, a service map and an MCP server. MIT licensed.
 
 
-## 13. Service Mesh
+## 14. Service Mesh
 
 Service mesh platforms with built-in telemetry, traffic control and observability features.
 
 - [Istio](https://istio.io/latest/docs/concepts/observability/) - Generates detailed telemetry for all service communications within a mesh.
 - [Kiali](https://www.kiali.io/) - Observability console for Istio with service mesh configuration capabilities. It helps you to understand the structure of your service mesh by inferring the topology, and also provides the health of your mesh.
 
-## 14. Observability as a Service
+## 15. Observability as a Service
 
 Hosted and managed observability services, from full-stack platforms to specialised logging, tracing, metrics and monitoring offerings.
 
@@ -687,7 +696,7 @@ Hosted and managed observability services, from full-stack platforms to speciali
 - [LogDrop](https://logdrop.io/) - Mobile and web observability platform. SDKs for iOS, Android, React Native, Flutter and web collect crashes, logs, network requests, device context and performance data from real users' devices, with APM, backend infrastructure monitoring, anomaly detection and an MCP server for AI assistants.
 - [Waitcher](https://waitcher.dev/docs/) - Synthetic monitoring from your repository. HTTP, certificate, API and Playwright-based browser checks are declared in `waitcher.json` and deployed with a CLI, with screenshots, logs and traces kept for every run and hosted status pages. Free plan available.
 
-## 15. Examples and Sandboxes
+## 16. Examples and Sandboxes
 
 Runnable demos, labs and sandboxes for learning and testing observability stacks and tools.
 
@@ -703,24 +712,43 @@ Runnable demos, labs and sandboxes for learning and testing observability stacks
 - [SnowOps Labs](https://github.com/snowops-oss/snowopslabs) - Local Kubernetes lab with Prometheus, Grafana, Loki and Tempo installed, plus injected faults to diagnose from the metrics, logs and traces.
 - [Observability in a Box (OIB)](https://github.com/matijazezelj/oib) - Docker Compose observability sandbox with Prometheus, Loki, Tempo, Alloy and Grafana, plus instrumented application examples.
 
-## 16. References
+## 17. Documentation
 
-Additional lists, communities, talks and reference material related to observability.
+Books, papers, articles and talks for learning about observability and related practices.
+
+### Books
+
+- [The Three Pillars of Observability](https://learning.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html) - Chapter from Distributed Systems Observability on logs, metrics and traces.
+
+### Papers
+
+- [Dapper, a Large-Scale Distributed Systems Tracing Infrastructure](https://research.google/pubs/dapper-a-large-scale-distributed-systems-tracing-infrastructure/) - Google's foundational paper on distributed tracing and sampling.
+
+### Articles
+
+- [AIOps Platforms and Tools Compared](https://aiagentsearch.ai/aiops-platforms-and-tools.html) - Comparison of eight AIOps platforms on self-hosting, OpenTelemetry support, approval before automated remediation, MCP support, and billing.
+
+### Talks & Videos
+
+- [Observability 3 Ways](https://speakerdeck.com/adriancole/observability-3-ways-logging-metrics-and-tracing) - Adrian Cole's talk on logging, metrics and tracing.
+
+## 18. References
+
+Additional lists, repositories and reference material related to observability.
 
 - [My Awesome SRE Repo ;-)](https://github.com/adriannovegil/awesome-sre)
 - [My Awesome Chaos Engineering Repo ;-)](https://github.com/adriannovegil/awesome-chaos-engineering)
 - [My Awesome Profiling Repo ;-)](https://github.com/adriannovegil/awesome-profiling)
 - https://github.com/crazy-canux/awesome-monitoring
 - https://github.com/Enapiuz/awesome-monitoring
-- https://speakerdeck.com/adriancole/observability-3-ways-logging-metrics-and-tracing
 - https://landscape.cncf.io/
 - https://www.influxdata.com/products/
 
-## 17. License
+## 19. License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
 
-## 18. Contributing
+## 20. Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
 
