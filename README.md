@@ -93,6 +93,7 @@ There are many more commands and methodologies you can apply to drill deeper.
 - [SenHub Agent](https://github.com/senhub-io/senhub-agent) - Open source OpenTelemetry agent; host metrics, logs, traces and SNMP collected once and served to OTLP, Prometheus, Zabbix, PRTG and Nagios at the same time.
 - [top](https://www.booleanworld.com/guide-linux-top-command/) - Allows users to monitor processes and system resource usage on Linux. It is one of the most useful tools in a sysadmin's toolbox, and it comes pre-installed on every distribution.
 - [htop](https://support.cloudways.com/system-monitoring-using-htop-command/) - Command line utility that allows you to interactively monitor your system's vital resources or server's processes in real time.
+- [host-pressure](https://github.com/elfenomenokim/host-pressure) - Reports CPU, memory and system pressure on one line or as JSON and lets scripts wait until a host has capacity for another job.
 - [ctop](https://github.com/bcicen/ctop) - Top-like interface for container metrics.
 - [sls-dev-tools](https://github.com/Theodo-UK/sls-dev-tools) - The Developer Tools for the Serverless World - think Chrome Dev Tools but for Serverless.
 - [OpenCensus](https://opencensus.io/) - Set of libraries for various languages that allow you to collect application metrics and distributed traces, then transfer the data to a backend of your choice in real time.
