@@ -43,6 +43,8 @@ This repo is not only for monitoring. As said Adrian Cole's in the talk about "[
 
 ## 1. Best Practices
 
+Reference material and practices for designing, operating and observing reliable systems.
+
 - [Best practices for monitoring cloud applications](https://docs.microsoft.com/en-us/azure/architecture/best-practices/monitoring)
 - [RMM Network Device Monitoring Acceptance Checklist](https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html) - Vendor-neutral checklist and CSV template for validating discovery, polling, data freshness, alert delivery, failure behavior, recovery, and operational ownership during a monitoring trial.
 - [The Three Pillars of Observability](https://learning.oreilly.com/library/view/distributed-systems-observability/9781492033431/ch04.html)
@@ -50,11 +52,9 @@ This repo is not only for monitoring. As said Adrian Cole's in the talk about "[
 
 ## 2. General Tools
 
-Before to start with huge observability solution. If you just need to control some application aspects, visualize how is working your system, or just identify a problem, may be usefull start with one, or a collection application, that help you to get this information in a __easy__ and __cheap__ way.
+Lightweight tools and utilities for quickly inspecting and troubleshooting a system before adopting a full observability stack.
 
-Additional to this, start with tools to get information about your system to determine if it's working well, can help you to define the final stack if you want to install a corporative solution to any project. I know some stories abot people that install, configure and even evolution some monitoring tools as a corporative solution, an when the solution is in production, they realize that the tools don't cover all the necessaries to control their applications :-D
-
-Following you can see an interesting post from Netflix writteb by [Brendan Gregg](http://www.brendangregg.com/) that show this very clear.
+The following post from Netflix, written by [Brendan Gregg](http://www.brendangregg.com/), shows this clearly.
 
 https://netflixtechblog.com/linux-performance-analysis-in-60-000-milliseconds-accc10403c55
 
@@ -155,6 +155,8 @@ There are many more commands and methodologies you can apply to drill deeper.
 
 ## 4. Load Generators and Synthetic Traffic
 
+Tools that generate load or synthetic traffic to test, benchmark and validate systems and applications.
+
 - [JMeter](https://jmeter.apache.org/) - Java application designed to load test functional behavior and measure performance. It was originally designed for testing Web Applications but has since expanded to other test functions.
 - [Taurus](https://github.com/Blazemeter/taurus) - Relies on JMeter, Gatling, Locust.io, Grinder and Selenium WebDriver as its underlying tools. Free and open source under Apache 2.0 License.
 - [K6](https://k6.io/) - Developer-centric, free and open-source load testing tool built for making performance testing a productive and enjoyable experience.
@@ -253,6 +255,8 @@ In addition, collectors can have other responsibilities. For example, some expos
 
 ## 7. Storage
 
+Databases and storage backends for telemetry data, from time series and logs to traces and graph data.
+
 ### Time Series Database
 
 <!--lint ignore double-link-->
@@ -323,6 +327,8 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [CouchDB](https://couchdb.apache.org/) - Seamless multi-master sync, that scales from Big Data to Mobile, with an Intuitive HTTP/JSON API and designed for Reliability.
 
 ## 8. Visualization
+
+Tools for exploring, querying and displaying telemetry through dashboards, traces, logs and uptime views.
 
 ### General & Tools
 
@@ -400,7 +406,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 
 ## 9. Processing and Analyze and Act
 
-Tools for rocessing the system data.
+Tools for processing system data.
 
 - Pipeline tools that receive system data in one format, buffer or generate additional value on the raw data, and usually output or store it in another or the same format
 - Usually ingests the data from a multitude of sources and also sends the results to different destinations
@@ -556,6 +562,8 @@ As GPU workloads become central to AI/ML production systems, observability at th
 
 ## 12. Application Performance Monitoring Solutions (APM)
 
+Application performance monitoring platforms and tools for tracing, error tracking, profiling and infrastructure visibility.
+
 - [servicenow - Cloud Observability](https://www.servicenow.com/products/observability.html) - Gain AI-powered insights to detect and quickly respond to changes in cloud-native and monolithic applications.
 - [DeepFlow](https://github.com/deepflowio/deepflow) - Implemented Zero Code data collection with eBPF for metrics, distributed tracing, request logs and function profiling, and is further integrated with SmartEncoding to achieve Full Stack correlation and efficient access to all observability data.
 - [DataBuff](https://github.com/databufflabs/databuff) - Open-source AI-native OpenTelemetry APM with an LLM-powered multi-agent workspace for querying traces, service topology, RED metrics, and alerts in natural language.
@@ -634,10 +642,14 @@ Just provide your read-only credentials and start getting insights in minutes.
 
 ## 13. Service Mesh
 
+Service mesh platforms with built-in telemetry, traffic control and observability features.
+
 - [Istio](https://istio.io/latest/docs/concepts/observability/) - Generates detailed telemetry for all service communications within a mesh.
 - [Kiali](https://www.kiali.io/) - Observability console for Istio with service mesh configuration capabilities. It helps you to understand the structure of your service mesh by inferring the topology, and also provides the health of your mesh.
 
 ## 14. Observability as a Service
+
+Hosted and managed observability services, from full-stack platforms to specialised logging, tracing, metrics and monitoring offerings.
 
 - [servicepilot](https://www.servicepilot.com/en/) - Modern monitoring platform.
 - [Instana](https://www.ibm.com/es-es/products/instana) - IBM® Instana® Observability is the gold standard of incident prevention with automated full-stack visibility, 1-second granularity and 3 seconds to notify.
@@ -679,6 +691,8 @@ Just provide your read-only credentials and start getting insights in minutes.
 
 ## 15. Examples and Sandboxes
 
+Runnable demos, labs and sandboxes for learning and testing observability stacks and tools.
+
 - [My Observability Sandbox](https://github.com/adriannovegil/observability-sandbox) - Get up and running with Prometheus, Thanos, Grafana, and more using Docker and Docker Compose.
 - [My Spring PetClinic Sample Application](https://github.com/adriannovegil/spring-petclinic-microservices-sre) - My fork of the official repository.
 - [Grafana tns](https://github.com/grafana/tns) - Observability Demo App.
@@ -692,6 +706,8 @@ Just provide your read-only credentials and start getting insights in minutes.
 - [Observability in a Box (OIB)](https://github.com/matijazezelj/oib) - Docker Compose observability sandbox with Prometheus, Loki, Tempo, Alloy and Grafana, plus instrumented application examples.
 
 ## 16. References
+
+Additional lists, communities, talks and reference material related to observability.
 
 - [My Awesome SRE Repo ;-)](https://github.com/adriannovegil/awesome-sre)
 - [My Awesome Chaos Engineering Repo ;-)](https://github.com/adriannovegil/awesome-chaos-engineering)
