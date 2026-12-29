@@ -723,6 +723,7 @@ Books, papers, articles and talks for learning about observability and related p
 ### Articles
 
 - [AIOps Platforms and Tools Compared](https://aiagentsearch.ai/aiops-platforms-and-tools.html) - Comparison of eight AIOps platforms on self-hosting, OpenTelemetry support, approval before automated remediation, MCP support, and billing.
+- [We Instrumented GitHub Actions](https://depot.dev/blog/we-instrumented-github-actions) - How Depot collects metrics and logs from GitHub Actions jobs with OpenTelemetry Collectors and stores them in ClickHouse.
 
 ### Talks & Videos
 
