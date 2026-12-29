@@ -243,6 +243,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [logden](https://github.com/ginkida/logden) - Compact centralized logging gateway that ingests logs over HTTP into a Go stdlib service and stores them in ClickHouse, built to run on a ~1 GB RAM VPS.
 - [kibbr](https://github.com/pratyaydeep/kibbr) - Log store for structured JSON logs that compresses them, often below zstd -19, and keeps them queryable from a CLI or web console. Single static Rust binary.
 - [LogCompress](https://github.com/TimurRakhmatullin86/logcompress) - Selects relevant log lines and correlated context for investigation from large log volumes. Reduces 100k+ lines to the ones that matter for a given query or incident.
+- [datapuppy](https://github.com/mdijkstra-oss/datapuppy) - Datadog-style log explorer that runs in the terminal. Reads JSON logs from files, folders or pipes and searches them live, with filter autocomplete, a zoomable chart of lines and errors, and a query mode for scripts.
 
 ### Events
 
