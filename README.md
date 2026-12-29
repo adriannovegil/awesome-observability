@@ -723,6 +723,7 @@ Books, papers, articles and talks for learning about observability and related p
 ### Articles
 
 - [AIOps Platforms and Tools Compared](https://aiagentsearch.ai/aiops-platforms-and-tools.html) - Comparison of eight AIOps platforms on self-hosting, OpenTelemetry support, approval before automated remediation, MCP support, and billing.
+- [Logging and Observability Tools Installed by AI Models](https://installrate.com/leaderboard/observability/) - Comparison of the logging and tracing stacks that Claude, GPT, Gemini and eight open-weight models install for five build tasks, with 95% bands and the pick of every answer.
 
 ### Talks & Videos
 
