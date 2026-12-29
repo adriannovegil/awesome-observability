@@ -352,6 +352,7 @@ Tools for exploring, querying and displaying telemetry through dashboards, trace
 - [Oxynote](https://github.com/oxynote/oxynote) - Self-hosted documentation workspace where pages embed live Prometheus charts next to the text explaining them, with draft review for runbooks.
 - [RKE2 observability pack](https://github.com/lbarrosby/rke2-observability-pack) - Grafana dashboards and Prometheus alerts for RKE2 clusters: control plane, embedded etcd and its snapshots, certificates, networking, ingress, and cost per namespace with or without OpenCost.
 - [NetCockpit](https://github.com/B2ZO0/netcockpit) - Self-hosted network monitoring cockpit for IT teams, built on Prometheus, Grafana, Loki and Zabbix: live network map, servers, VMware and Proxmox, alerts and a TV wall screen.
+- [Mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency, read-only Node.js dashboard for live logs, listening ports, processes, system metrics, and SQLite databases.
 
 ### Tracing
 
