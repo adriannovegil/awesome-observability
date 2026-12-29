@@ -723,6 +723,7 @@ Books, papers, articles and talks for learning about observability and related p
 ### Articles
 
 - [AIOps Platforms and Tools Compared](https://aiagentsearch.ai/aiops-platforms-and-tools.html) - Comparison of eight AIOps platforms on self-hosting, OpenTelemetry support, approval before automated remediation, MCP support, and billing.
+- [OpenSearch, Loki, Quickwit and ClickHouse: Which Platform Should You Choose for Logs and Observability in 2026?](https://alexandre-vazquez.com/opensearch-loki-quickwit-clickhouse-observability-2026/) - Comparison of four log backends by storage and index model, full-text search, query latency, cost, Kubernetes and Grafana fit, and main operational risk, with guidance by team profile.
 
 ### Talks & Videos
 
