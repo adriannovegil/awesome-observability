@@ -746,9 +746,10 @@ Additional lists, repositories and reference material related to observability.
 - https://github.com/crazy-canux/awesome-monitoring
 - https://github.com/Enapiuz/awesome-monitoring
 - https://landscape.cncf.io/
-- https://www.influxdata.com/products/
 
 ## 19. License
+
+This work is released under the CC0 1.0 Universal license.
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
 
