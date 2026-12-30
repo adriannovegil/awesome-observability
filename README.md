@@ -580,6 +580,7 @@ Tools for uptime, synthetic and status monitoring across websites, APIs and serv
 - [Gatus](https://github.com/TwiN/gatus) - Self-hosted health dashboard with HTTP, TCP, ICMP, and DNS checks defined as code and multi-channel alerting.
 - [NextReset](https://nextreset.ai/) - Independent, source-linked health and status tracker for AI services, including incident links and Codex reset history.
 - [Beamfar](https://beamfar.com) - Uptime, SSL certificate, DNS and SEO-signal monitoring for websites from more than one region, where each incident lists what changed just before it, with status pages, a REST API and a read-only MCP server. Free for 1 website, checked every 5 minutes.
+- [Heartbell](https://heartbell.dev/) - Dead man's switch monitoring for cron jobs and AI agents: a job or agent checks in over HTTP or MCP, and a late, failed or stalled run raises an alert. Also timers, a webhook inbox and ask-a-human approvals. Free: 10 checks with no signup, 20 once a person claims the account.
 
 ## 15. Observability Platforms
 
