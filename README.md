@@ -259,6 +259,7 @@ In addition, collectors can have other responsibilities. For example, some expos
 - [CardiGauge](https://github.com/redpeak-software/cardigauge-action) - Offline static cardinality risk linter and CI gate for OpenTelemetry, Prometheus, Datadog, and PromQL metrics across Go, Python, JS/TS, and YAML.
 - [OpenTelemetry Collector error lookup](https://rahulranjan.org/2026/10/04/opentelemetry-collector-troubleshooting/) - Paste a Collector error message to find its cause and fix. Covers startup, connection, TLS, authentication and queue errors, reproduced with Collector contrib v0.167.0.
 - [MetricGuard](https://github.com/Maffiay/metricguard) - Zero-dependency offline observability FinOps static linter CLI that detects high-cardinality metric labels across OpenTelemetry, Prometheus, Datadog, AWS CloudWatch, and Sentry Metrics with monthly blast-radius cost estimates and SARIF CI output.
+- [otel-as-code](https://github.com/radra23/otel-as-code-plugin) - Claude Code plugin and Codex skills that generate OpenTelemetry SDK bootstrap, Collector configuration and Terraform for observability backends from a repository scan, with semantic-convention linting.
 
 ## 8. Storage
 
