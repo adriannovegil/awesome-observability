@@ -580,6 +580,7 @@ Tools for uptime, synthetic and status monitoring across websites, APIs and serv
 - [Gatus](https://github.com/TwiN/gatus) - Self-hosted health dashboard with HTTP, TCP, ICMP, and DNS checks defined as code and multi-channel alerting.
 - [NextReset](https://nextreset.ai/) - Independent, source-linked health and status tracker for AI services, including incident links and Codex reset history.
 - [Beamfar](https://beamfar.com) - Uptime, SSL certificate, DNS and SEO-signal monitoring for websites from more than one region, where each incident lists what changed just before it, with status pages, a REST API and a read-only MCP server. Free for 1 website, checked every 5 minutes.
+- [SiteQuiet](https://sitequiet.com) - Hosted website monitoring: uptime every 5 minutes, SSL certificate, domain expiry, broken links and contact-form presence, with email alerts after a problem is confirmed. Free one-off scan without sign-up; paid plans from $10/month per website.
 
 ## 15. Observability Platforms
 
