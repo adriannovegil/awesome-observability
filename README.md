@@ -280,7 +280,7 @@ Databases and storage backends for telemetry data, from time series and logs to 
 - [TimescaleDB](https://www.tigerdata.com/) - PostgreSQL for time-series.
 - [QuestDB](https://questdb.com/) - The fastest open source time series database.
 - [GreptimeDB](https://github.com/GreptimeTeam/greptimedb) - Open-source, cloud-native observability database with unified SQL and PromQL support for metrics, logs, and traces.
-- [LynxDB](https://github.com/lynxbase/lynxdb) - Open-source, S3-native search and columnar analytics for unstructured data. Query Parquet and Iceberg in place with PPL, SQL and LogSQL. One static Go binary, Apache 2.0.
+- [LynxDB](https://github.com/lynxbase/lynxdb) - Open-source, S3-native search and columnar analytics for unstructured data. Query Parquet and Iceberg in place with SQL and PPL. One static Go binary, Apache 2.0.
 
 ### Time Series Cache
 
