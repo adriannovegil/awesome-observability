@@ -431,6 +431,7 @@ Tools for processing system data.
 - [SLO Error Budget Calculator](https://github.com/kkkevins/slo-error-budget-calculator) - Browser-based SLO error budget and burn-rate calculator that generates multiwindow, multi-burn-rate Prometheus alerting rules.
 - [anypush-alertmanager](https://github.com/anypush/anypush-alertmanager) - Alertmanager webhook receiver that sends alerts to a phone with Ack and Snooze; Ack creates a silence while the alert fires. MIT bridge, delivery through the hosted anypush app.
 - [Lapilli](https://github.com/lapilli-project/lapilli) - Replays Prometheus alerting rules over past metrics and judges each alert against an incident record, showing which rules caught incidents and which only made noise.
+- [Hermes](https://github.com/StyxWorks/hermes) - Go library for dispatching alerts across Discord, Slack, Telegram, Matrix, email, Web Push, ntfy, Gotify, Pushover, Apprise, and webhooks with SSRF-checked outbound HTTP delivery and retries.
 
 ### Triggers
 
