@@ -612,6 +612,7 @@ Platforms and services for application and infrastructure observability, grouped
 - [Checkmk Server](https://checkmk.com/) - Monitor your entire hybrid IT infrastructure.
 - [Icinga](https://icinga.com/) - The Icinga stack spans six core strengths that cover all aspects of monitoring.
 - [Sentry](https://sentry.io/welcome/) - From error tracking to performance monitoring, developers can see what actually matters, solve quicker, and learn continuously about their applications - from the frontend to the backend.
+- [Caliper APM](https://github.com/caliper-apm/caliper) - Self-hosted mobile monitoring for comparing crash rates and slow frames across Android and iOS releases.
 - [GlitchTip](https://glitchtip.com/) - Open source, Sentry-compatible error tracking that can be self-hosted, with uptime monitoring.
 - [Epure](https://github.com/epure-sh/epure) - Error tracking that keeps your Sentry SDK (change the DSN). Errors only, Rust + PostgreSQL, AGPL-3.0.
 - [OpenFault](https://github.com/OpenFault/openfault) - Self-hosted, Sentry-compatible error tracker. One container, SQLite, MCP-first.
