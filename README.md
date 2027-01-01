@@ -49,6 +49,7 @@ Practices, checklists and templates for designing, operating and observing relia
 
 - [Best practices for monitoring cloud applications](https://docs.microsoft.com/en-us/azure/architecture/best-practices/monitoring)
 - [RMM Network Device Monitoring Acceptance Checklist](https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-network-device-monitoring-acceptance-checklist.html) - Vendor-neutral checklist and CSV template for validating discovery, polling, data freshness, alert delivery, failure behavior, recovery, and operational ownership during a monitoring trial.
+- [From alert to root cause](https://github.com/ctlplne/probectl/blob/main/docs/journeys/alert-to-root-cause.md) - A worked incident triage guide using probectl to check a suspected cause against topology and recent changes.
 
 ## 2. Standards & Specifications
 
