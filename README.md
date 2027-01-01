@@ -364,6 +364,7 @@ Tools for exploring, querying and displaying telemetry through dashboards, trace
 <!--lint ignore double-link-->
 - [Haystack](https://expediadotcom.github.io/haystack/) - A resilient, scalable tracing and analysis system.
 - [Last9](https://last9.io/docs/traces/) - Traces Explorer with filtering, span attributes, waterfall visualizations, and SQL ad-hoc querying; fully OpenTelemetry-native.
+- [TraceDiff](https://github.com/windsup516/TraceDiff) - Local dashboard for comparing span relationships, status and duration across two OTLP/JSON traces. Flags ambiguous matches between repeated spans.
 
 ### Graph of Nodes
 
