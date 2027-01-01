@@ -528,6 +528,8 @@ As LLMs and AI agents become core to modern applications, observability for thes
 - [Kaeso](https://github.com/logicplanes/kaeso) - MIT Rust self-hosted AI gateway with hard or soft budgets and request logs that record cost and timing.
 - [Spend Brake](https://github.com/KIvanow/spend-brake) - Egress proxy that prices paid API calls before they leave and enforces hard dollar caps per org, key, agent, session and SKU, with Prometheus metrics and OpenTelemetry spans. Self-hostable with Docker Compose, Apache-2.0 core.
 
+- [AI Agent Observability: 25-Point Production Checklist](https://www.aiobs.cloud/ai-agent-observability-in-production/) - Production readiness checklist for tracing, evaluating and costing LLM agents, with each check tied to a documented incident.
+
 ## 12. GPU Observability
 
 As GPU workloads become central to AI/ML production systems, observability at the GPU level has emerged as a discipline of its own. Unlike traditional APM, GPU observability focuses on __CUDA tracing__, __causal chain analysis__ linking host kernel events to GPU latency, and __zero-config eBPF instrumentation__ for always-on production use.
