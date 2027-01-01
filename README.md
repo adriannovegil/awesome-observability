@@ -741,6 +741,7 @@ Books, papers, articles and talks for learning about observability and related p
 - [OpenSearch, Loki, Quickwit and ClickHouse: Which Platform Should You Choose for Logs and Observability in 2026?](https://alexandre-vazquez.com/opensearch-loki-quickwit-clickhouse-observability-2026/) - Comparison of four log backends by storage and index model, full-text search, query latency, cost, Kubernetes and Grafana fit, and main operational risk, with guidance by team profile.
 - [We Instrumented GitHub Actions](https://depot.dev/blog/we-instrumented-github-actions) - How Depot collects metrics and logs from GitHub Actions jobs with OpenTelemetry Collectors and stores them in ClickHouse.
 - [Observing Lambda Durable Functions](https://depot.dev/blog/observing-lambda-durable-functions) - How to trace AWS Lambda durable functions with OpenTelemetry, covering replayed spans, startup time and grouping of durable steps.
+- [Log Retention by Host](https://usebeep.dev/guides/log-retention-by-host) - Comparison of how long nine app hosting platforms keep runtime logs on each plan, what 30 days of history costs, and how each one forwards logs to other tools.
 
 ### Talks & Videos
 
