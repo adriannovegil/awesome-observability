@@ -588,6 +588,7 @@ Tools for uptime, synthetic and status monitoring across websites, APIs and serv
 - [NextReset](https://nextreset.ai/) - Independent, source-linked health and status tracker for AI services, including incident links and Codex reset history.
 - [Beamfar](https://beamfar.com) - Uptime, SSL certificate, DNS and SEO-signal monitoring for websites from more than one region, where each incident lists what changed just before it, with status pages, a REST API and a read-only MCP server. Free for 1 website, checked every 5 minutes.
 - [ZoneBI](https://zonebi.com/en/) - Checks domain expiry, DNS, SSL certificates, uptime and email authentication (SPF/DKIM/DMARC) for a domain, with alerts and status pages.
+- [Boring Utils Job Check-ins](https://boringutils.com/job-check-ins) - Email alerts for late check-ins from scheduled jobs, such as a client’s nightly backup. The job sends an HTTPS request after it succeeds.
 
 ## 15. Observability Platforms
 
