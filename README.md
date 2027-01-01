@@ -508,6 +508,7 @@ As LLMs and AI agents become core to modern applications, observability for thes
 - [BrowserTrace](https://github.com/aaronlab/browsertrace) - Local-first trace viewer for AI browser-agent failures, capturing screenshots, URLs, actions, model I/O, status, errors, and public-safe HTML exports.
 - [Cognipeer Observability](https://github.com/Cognipeer/cognipeer-observability) - Python and TypeScript packages that send traces, tool calls, token usage, cost and latency from agent frameworks such as LangChain, LangGraph and OpenAI Agents, and from OpenTelemetry-instrumented agents, to Cognipeer Console.
 - [spantruth](https://github.com/Plexito-de/spantruth) - Checks whether LLM instrumentation reports the truth. A local fake provider serves OpenAI and Anthropic responses, including streams, prompt-cache hits, 429s and dropped connections, to OpenLLMetry, OpenInference and the OpenTelemetry GenAI instrumentation, and spantruth compares the token counts, models and errors on their spans, and whether each span ends, with what was sent. Apache-2.0.
+- [Global B2B Compliance MCP](https://github.com/ldc861117/global-b2b-compliance-mcp) - Open-source MCP server and Envoy/Kubernetes cold-fallback sidecar for AI agents, exporting OpenTelemetry OTLP/Prometheus telemetry for EU VIES VAT, Brazil BCB PTAX, and US Federal Register checks.
 
 ### Cost & Usage Tracking
 
