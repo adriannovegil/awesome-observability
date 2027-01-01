@@ -500,6 +500,7 @@ As LLMs and AI agents become core to modern applications, observability for thes
 - [obstack](https://github.com/ZiGudist/obstack) - Open-source observability for AI software. Joins API requests, agent steps, tool calls, LLM calls, logs and Kubernetes pods in one OpenTelemetry trace, with cost per request and an MCP server for coding agents. Self-hostable with Docker or Helm, AGPL-3.0.
 - [Evidova](https://evidova.com/) - Managed monitoring for live AI agents: scores real conversations against your own rules and shows which rules failed and where. Workspaces by invitation.
 - [LangWatch](https://github.com/langwatch/langwatch) - Open-source platform to trace, evaluate and test LLM apps and AI agents. Accepts traces from any OpenTelemetry library over OTLP/HTTP and can be self-hosted.
+- [mcpd](https://github.com/loruorg/mcpd) - Open-source tracing and evaluation for AI agents. Takes OpenTelemetry (gen_ai and OpenInference conventions), records each prompt, tool call, latency and cost, and runs durable workflows. Single Rust binary, self-hosted or hosted, Apache-2.0.
 
 ### Instrumentation & SDKs
 
