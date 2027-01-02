@@ -364,6 +364,7 @@ Tools for exploring, querying and displaying telemetry through dashboards, trace
 <!--lint ignore double-link-->
 - [Haystack](https://expediadotcom.github.io/haystack/) - A resilient, scalable tracing and analysis system.
 - [Last9](https://last9.io/docs/traces/) - Traces Explorer with filtering, span attributes, waterfall visualizations, and SQL ad-hoc querying; fully OpenTelemetry-native.
+- [OTLP Trace Viewer](https://otlpview.pages.dev/) - Open-source client-side browser visualizer for binary OTLP Protobuf, Collector NDJSON, and Jaeger trace files.
 
 ### Graph of Nodes
 
