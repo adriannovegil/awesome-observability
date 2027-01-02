@@ -399,6 +399,7 @@ Tools for processing system data.
 - [log10x-mcp](https://github.com/log-10x/log10x-mcp) - MCP server that ranks log patterns by volume and cost and plans compact, tier down or offload for the excess over each cap on Splunk, Datadog, Elasticsearch, CloudWatch and ClickHouse. Runs locally; read-only without an API key.
 - [LogReducer](https://github.com/hyperi-io/logreducer) - Reduces gigabytes of logs to a small sample. The sample keeps every log pattern and every error. CLI or Python library.
 - [Data Fusion Engine](https://hyperi.io/data-fusion-engine/) - Writes data from every source to ClickHouse with its context joined in. Has ready-to-use schemas, pipelines and dashboards. Runs in your environment.
+- [Kibana Log Investigation MCP](https://github.com/Havesomecode/kibana-mcp-server) - Read-only MCP server for investigating logs through Kibana, limited to indexes explicitly chosen by the user.
 
 ### Alerts
 
