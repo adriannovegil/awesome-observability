@@ -527,6 +527,7 @@ As LLMs and AI agents become core to modern applications, observability for thes
 - [LLMBrake](https://github.com/llmbrake/llmbrake) - In-process TypeScript library that enforces a monthly USD budget per customer on OpenAI-compatible chat-completions calls (Anthropic via its OpenAI-compatible endpoint), downgrades to a cheaper model near the cap, and throws before the provider call at 100%.
 - [Kaeso](https://github.com/logicplanes/kaeso) - MIT Rust self-hosted AI gateway with hard or soft budgets and request logs that record cost and timing.
 - [Spend Brake](https://github.com/KIvanow/spend-brake) - Egress proxy that prices paid API calls before they leave and enforces hard dollar caps per org, key, agent, session and SKU, with Prometheus metrics and OpenTelemetry spans. Self-hostable with Docker Compose, Apache-2.0 core.
+- [Token Ledger](https://github.com/Zacaria/token-ledger) - Self-hostable web app, HTTP API and MCP server comparing LLM token prices and estimating monthly costs for a given workload.
 
 ## 12. GPU Observability
 
